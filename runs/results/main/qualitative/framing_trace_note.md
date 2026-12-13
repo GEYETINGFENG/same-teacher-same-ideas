@@ -1,4 +1,4 @@
-# Task 5: Framing trace through the neutral rewrite and H3
+# Framing trace through the neutral rewrite and H3
 
 **Setup.** The analysis is locked as `main_framing_trace` (commit 755a003). The lock went in before any rewritten or H3 answer was counted; Table 2's as-written values were already known. `figures/framing_trace.py` keeps the markers and prompts of `qual_markers.py`, reproduces Table 2 exactly, and writes `runs/results/main/qualitative/framing_trace.json`.
 
