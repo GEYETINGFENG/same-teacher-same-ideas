@@ -1,6 +1,8 @@
 numpy
 scipy
 scikit-learn
+nltk
+matplotlib
 pyyaml
 httpx
 datasets
