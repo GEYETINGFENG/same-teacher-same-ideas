@@ -113,8 +113,7 @@ locking, and locks are never rewritten. A new analysis gets a new section and it
 
 Every figure and table is computed from the result summaries under `runs/results/main/`, so no number is typed by
 hand. `python3 -m figures.make_all` redraws the figures into `figures/`, and `python3 -m figures.make_tables` writes
-the LaTeX rows of the tables. Numbers below follow the paper; Figures 1 to 4 and Tables 1 and 2 are also those of the
-course report.
+the LaTeX rows of the tables. Numbers below follow the paper.
 
 | Figure or table | Result summaries in `runs/results/main/` | Script |
 |---|---|---|
