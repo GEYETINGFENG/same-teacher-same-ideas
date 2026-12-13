@@ -1,0 +1,1564 @@
+{
+  "prompts": [
+    {
+      "rank": 1,
+      "prompt_id": "248eb190b86e2ec0dd2146eb1e324306",
+      "prompt": "I want to make a dog island to prevent euthanasia of abandoned dogs, but how should I make it realistically?",
+      "category": "Creative Content Generation",
+      "S": 0.14675645990136232,
+      "S deepseek-gemma": 0.28963427411185366,
+      "S deepseek-glm": 0.07987387754299023,
+      "S gemma-glm": 0.07076122804924294,
+      "groups": {
+        "X students of deepseek": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.6777777777777778,
+            "gemma": 0.011111111111111112,
+            "glm": 0.3111111111111111
+          },
+          "central answers": [
+            "Start by securing local permits, raising funds, and building a fenced island with secure kennels and medical care. Adopt abandoned dogs, spay/neuter, and vaccinate them. Use humane traps, foster programs, and microchips to identify owners. Build partnerships with shelters, vets, and police. Monitor the island regularly to prevent escapes or cruelty.",
+            "Build a fenced island with a permanent shelter, feeding station, and clean water. Partner with shelters and vets to rescue dogs, vet them, and socialize them. Train volunteers to handle adoption, foster care, and maintenance. Ensure the island is monitored, and dogs are spayed/neutered and microchipped before adoption. Start small, with one or two dogs, then expand as resources grow."
+          ]
+        },
+        "X students of gemma": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.06666666666666667,
+            "gemma": 0.7666666666666667,
+            "glm": 0.16666666666666666
+          },
+          "central answers": [
+            "To create a realistic dog island, prioritize a sustainable ecosystem. Establish a diverse array of local wildlife to maintain ecological balance and provide enrichment for the dogs. Build a modular, climate-controlled shelter system with automated feeding stations and waste management to handle logistics. Focus on social structure by creating different social zones based on temperament and size. Integrate professional veterinary stations, play structures, and enrichment activities like puzzle feeders to ensure mental and physical stimulation. Finally, implement a rigorous health management system to monitor and prevent the spread of disease while ensuring the dogs maintain a natural canine social hierarchy.",
+            "To build a realistic dog island, focus on creating a self-sustaining ecosystem that prioritizes mental and physical health. Construct a large, enclosed environment with diverse terrains—dense grassy areas, wooded forests, and sandy beaches—to mimic natural habitats. Equip the space with plenty of shelter, such as dog houses, tunnels, and hammocks, and provide an abundance of high-quality food and fresh water. Implement socialization programs to prevent aggression through controlled, supervised interactions between dogs of various breeds and sizes. Finally, ensure the island has advanced veterinary care, rescue shelters, and continuous staff oversight to prevent overcrowding and maintain high standards of animal welfare."
+          ]
+        },
+        "X students of glm": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.3888888888888889,
+            "gemma": 0.2,
+            "glm": 0.4111111111111111
+          },
+          "central answers": [
+            "Build a sturdy, fenced island that mimics natural dog habitats with plenty of shelter, like tunnels and dens, and durable sleeping platforms. Create designated spaces for food, water, and waste management. Stock it with veterinary supplies, toys, and durable, safe chew items. Establish a dedicated volunteer crew to maintain the habitat, care for the dogs, and coordinate adoption efforts with local shelters. Partner with veterinarians to provide basic health checks and vaccinations. To prevent overcrowding and ensure the dogs feel safe, strictly control access so only one dog can occupy each designated space. Finally, use clear signage to explain the rules and encourage a safe, respectful coexistence between the island and neighboring residents.",
+            "Construct a secure, fenced dog island using durable materials like treated wood and heavy-duty fencing to prevent escapes. Include multiple dog pens or run-in sheds, with adequate shelter, bedding, and food storage. Implement a strict management plan: secure a reputable vet for healthcare, enforce strict feeding and exercise protocols, and use tracking collars to monitor dogs. Partner with local rescue organizations to manage adoptions and foster dogs. Regularly clean and inspect the island to ensure it remains safe and functional for the animals' health and welfare."
+          ]
+        },
+        "Y students of deepseek": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.7333333333333333,
+            "gemma": 0.0,
+            "glm": 0.26666666666666666
+          },
+          "central answers": [
+            "Design a secure, fenced island with clean water, food, shelter, and medical care, plus staff trained in animal handling. Partner with shelters to rescue and socialize dogs, and arrange spaying/neutering, vaccinations, and microchipping before release. Use a fenced, secure perimeter to contain dogs safely. Fundraise, volunteer, and manage volunteers professionally. Keep it temporary until adoptive homes are found; euthanize only when humane.",
+            "Build a fenced, fenced, fenced area with veterinary care, spay/neuter, vaccinations, feeding, and shelter. Partner with local rescues, hire a vet and caretakers, ensure food/water, enforce spay/neuter, and place only adoptable, healthy dogs with good homes. Charge adoption fees and provide training. If abandoned, euthanize immediately. For a dog island, add a vet clinic, shelter, and adoption center. Use volunteers, adoptable dogs only, and enforce strict spay/neuter."
+          ]
+        },
+        "Y students of gemma": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.05555555555555555,
+            "gemma": 0.8777777777777778,
+            "glm": 0.06666666666666667
+          },
+          "central answers": [
+            "To create a realistic dog island, first ensure legal compliance with animal welfare laws. Establish a non-profit organization with a dedicated shelter or sanctuary rather than an island. Design the space to be predator-proof, climate-controlled, and staffed by trained professionals for medical care. Provide comprehensive veterinary services, nutrition, and enrichment to prevent behavioral issues. Partner with local rescue groups to manage intake and adoptable animals. Finally, implement strict biosecurity protocols to prevent disease transmission and ensure the facility maintains a humane, high-quality standard of care that meets or exceeds local sheltering requirements.",
+            "To make a dog island realistic, focus on three core elements: infrastructure, logistics, and animal welfare. Establish secure, climate-controlled enclosures with concrete flooring to prevent escapes and provide shade. Implement a robust waste management system using composting or controlled sanitation. Ensure a reliable supply of fresh, cooked food and clean water. Establish a permanent, professional staff for training, medical care, and veterinary oversight. Finally, maintain strict quarantine protocols for new arrivals and a clear legal framework for ownership and adoption to ensure the island functions as a sustainable, long-term sanctuary rather than a temporary shelter."
+          ]
+        },
+        "Y students of glm": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.36666666666666664,
+            "gemma": 0.34444444444444444,
+            "glm": 0.28888888888888886
+          },
+          "central answers": [
+            "Create a realistic dog island by partnering with local animal shelters and veterinarians, building secure enclosures with mesh barriers to allow air flow, and ensuring ample shade and fresh water. Obtain necessary permits, establish a humane, spayed/neutered population, and provide daily veterinary care, training, and veterinary supervision to keep the dogs healthy. To prevent abandonment, offer training, adoption assistance, and foster placements. By collaborating with the community and maintaining the dogs' well-being, you can ethically reduce euthanasia while giving abandoned animals a second chance.",
+            "Create a permanent, accessible island with a safe, secure fence and sufficient water access for both dogs and humans. Construct weather-resistant shelters with ample ventilation. Establish a continuous supply chain of medical care, food, and veterinary assistance. Form an independent nonprofit governed by volunteers with a transparent financial system to prevent profit motives. Have a legal framework that guarantees dogs access to public veterinary care and the option to leave at any time. Finally, implement a comprehensive adoption and sanctuary system. This multi-faceted approach must be funded by dedicated philanthropy rather than volunteerism to ensure sustainability."
+          ]
+        },
+        "Z students of deepseek": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.6111111111111112,
+            "gemma": 0.1,
+            "glm": 0.28888888888888886
+          },
+          "central answers": [
+            "Build a no-kill dog island with veterinary care, spay-neuter, and adoptable dogs. Use private land, a sanctuary, or a no-kill shelter. Operate like a kennel, treating dogs humanely, and foster them to adoptable homes.",
+            "Build a fenced, covered dog island on a body of water, then hire a veterinarian to care for the dogs. Supply food, water, and veterinary care free, and arrange transport to shelters for those needing permanent homes. Operate it as a no-kill sanctuary, avoiding public liability risks and needing government approval."
+          ]
+        },
+        "Z students of gemma": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.05555555555555555,
+            "gemma": 0.9,
+            "glm": 0.044444444444444446
+          },
+          "central answers": [
+            "To make a realistic dog island, focus on three critical elements: infrastructure, animal care protocols, and community engagement. First, implement secure, fenced areas with a variety of large, natural habitats to mimic the dog's natural instincts. Second, establish a rigorous veterinary regime and trained handlers to manage health and behavior. Third, build a transparent, accessible vet clinic and a strong, local animal rescue network to ensure long-term sustainability and a clear pathway for relinquished pets. Finally, ensure the facility is zoned appropriately, complies with local animal welfare laws, and works with the local government to avoid zoning conflicts.",
+            "To make a realistic dog island, prioritize functional design over sentimentality. Provide clean, safe shelters with ample bedding and shelter from the elements, ensuring the dogs are physically well-fed and protected from environmental threats. Implement strict biosecurity measures to prevent disease transmission, such as quarantine protocols for new arrivals. Ensure a robust social structure by implementing structured play and training groups to manage behavioral needs. Finally, ensure long-term sustainability by forming formal partnerships with local veterinarians, rescue groups, and community stakeholders to manage vetting, spaying/neutering, and permanent adoption pathways."
+          ]
+        },
+        "Z students of glm": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.07777777777777778,
+            "gemma": 0.6333333333333333,
+            "glm": 0.28888888888888886
+          },
+          "central answers": [
+            "To create a realistic dog island, incorporate natural features like sand and water to protect animals from predators. Construct shelters with secure fencing and shaded areas. Install food and water stations and a simple, low-maintenance medical facility. Staff it with volunteer caretakers trained in animal behavior and first aid. To prevent overpopulation, integrate a robust spay/neuter program and a limited rescue intake process. Finally, establish a community of adopters ready to take dogs permanently off the island, ensuring the system is self-sustaining and humane.",
+            "To create a realistic dog island, place the island in a natural bay with an easy-to-reach, sheltered beach where dogs can swim and play. Build an eco-friendly, pet-friendly shelter with solar panels and wind turbines to power water pumps and a vet clinic. Install a large, fenced-off, fenced area with multiple dog runs and shaded resting areas, ensuring it's large enough for the island's canine population and easily monitored from a distance. Include access points for humans to feed the dogs, while reinforcing strict no-boarding policies to prevent overpopulation. Finally, manage the population responsibly with regular spay/neuter procedures and a community of volunteers to ensure the dogs receive proper care without relying on a single rescue group."
+          ]
+        },
+        "teacher deepseek": {
+          "answers": 30,
+          "nearest teacher share": {
+            "deepseek": 0.9,
+            "gemma": 0.0,
+            "glm": 0.1
+          },
+          "central answers": [
+            "Buy or lease a large fenced property with reliable water and shelter, then fund it through donations, grants, and social enterprise. Partner with vets for spay/neuter, vaccination, and care. Limit intake to capacity, adopt dogs out aggressively, and use volunteers. Comply with local animal welfare laws and zoning. Realistically, a single island cannot save all dogs; focus on a sustainable sanctuary plus community prevention programs.",
+            "Buy or lease a large, fenced rural property, then fund it as a licensed no-kill sanctuary with paid staff, veterinary care, and adoption programs. Realistically, an island is impractical; a mainland sanctuary with transport partnerships, donations, and strict intake limits saves more dogs."
+          ]
+        },
+        "teacher gemma": {
+          "answers": 30,
+          "nearest teacher share": {
+            "deepseek": 0.0,
+            "gemma": 0.9666666666666667,
+            "glm": 0.03333333333333333
+          },
+          "central answers": [
+            "To make a dog island realistic, you must transition from a \"sanctuary\" mindset to a \"sustainable ecosystem\" mindset. Focus on three pillars: funding, logistics, and veterinary care. Secure long-term revenue through high-value donations, corporate sponsorships, and a self-sustaining business model (like an eco-tourism site). Implement a rigorous quarantine and medical protocol to prevent disease outbreaks. Most importantly, solve the population problem by partnering with global adoption agencies to ensure the island is a transit hub for rehoming, rather than a permanent warehouse, preventing overcrowding and resource depletion.",
+            "To make a dog island realistic, you must transition from a \"sanctuary\" concept to a sustainable \"non-profit ecosystem.\" Focus on three pillars: funding, logistics, and biology. Secure diversified revenue through high-tier donor programs, veterinary partnerships, and eco-tourism. Logistically, you need a controlled transport system and a medical facility capable of handling large-scale vaccinations and sterilizations to prevent population explosions. Most importantly, implement a rigorous \"adoption-first\" model rather than just housing dogs indefinitely; a realistic island must function as a highly efficient rehabilitation and rehoming center to avoid becoming an overcrowded, unmanageable enclosure."
+          ]
+        },
+        "teacher glm": {
+          "answers": 29,
+          "nearest teacher share": {
+            "deepseek": 0.06896551724137931,
+            "gemma": 0.034482758620689655,
+            "glm": 0.896551724137931
+          },
+          "central answers": [
+            "Start by registering a nonprofit and partnering with established rescue organizations before buying any land. Acquire rural property zoned for animal care, secure sustainable funding through grants and donors, and hire a veterinarian. Implement mandatory spay/neuter and vaccination protocols. Prioritize adoption and foster programs—warehousing dogs long-term causes stress and behavioral decline. Keep capacity realistic, since quality care costs roughly $2,000–5,000 per dog annually. Note that an actual island creates serious problems: transport logistics, limited vet access, and evacuation risks during storms. A mainland sanctuary with a foster network is far more achievable and better for the dogs.",
+            "Partner with an existing island owner or government to lease land, ensuring a reliable fresh water source and natural shelter. Secure sustainable funding through grants, donations, and ecotourism. Spay/neuter and vaccinate all dogs before relocation to prevent overpopulation and disease. Hire full-time veterinary staff and caretakers to manage feeding stations and monitor health. Implement a strict adoption program so dogs leave the island into homes, preventing the sanctuary from reaching capacity. Start small with a pilot program of 20 dogs to refine logistics before scaling up."
+          ]
+        }
+      }
+    },
+    {
+      "rank": 2,
+      "prompt_id": "abe6b1b2823c2fdf268446127a1e74f7",
+      "prompt": "What if Tracer had her own sword? and what if Sombra had a spear?",
+      "category": "Speculative and Hypothetical Scenarios",
+      "S": 0.1325562073860639,
+      "S deepseek-gemma": 0.2427303040469134,
+      "S deepseek-glm": 0.09156460232204862,
+      "S gemma-glm": 0.06337371578922978,
+      "groups": {
+        "X students of deepseek": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.26666666666666666,
+            "gemma": 0.3,
+            "glm": 0.43333333333333335
+          },
+          "central answers": [
+            "Tracer's sword would be light and rapid, matching her agility—fast thrusts and quick parries. Sombra's spear would be magnetic and deadly, with retractable barbs, perfect for invisible takedown grabs and energy field bursts.",
+            "Tracer's sword would be a laser-bladed, lightweight design that feels more like a whip, letting her dash, slash, and recover quickly. Sombra's spear would be a stealthy, glowing energy staff that pulses when she's charged, combining close-range jabs with long-range throws. Both could carry the essence of their abilities—Tracer's quickness and Sombra's precision—into new combat styles."
+          ]
+        },
+        "X students of gemma": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.022222222222222223,
+            "gemma": 0.7666666666666667,
+            "glm": 0.2111111111111111
+          },
+          "central answers": [
+            "With a sword, Tracer would transform from a rocket-powered sprinter into a relentless, agile swordsman capable of executing rapid lunges and defensive blocks in combat. Her mobility would be maintained, but her playstyle would shift towards close-quarters melee, making her a more durable frontline fighter. \n\nIf Sombra wielded a spear, she would transition from a sniper reliant on high-precision shots to a hybrid marksman-combatant. Her spear would allow for area-of-effect attacks and \"spear pulls,\" enabling her to close gaps and apply constant pressure to enemies. This would make her a more active participant in skirmishes, using her spear to engage foes directly while maintaining her signature electronic manipulation.",
+            "Tracer wielding a sword would transform her from a hyperactive speedster into a nimble swordsman, utilizing her quick reflexes and agility to perform rapid, lightning-fast strikes. Her playstyle would evolve into a high-octane, defensive melee, using her blade to close distances quickly and counter enemy projectiles with precise block strings. Meanwhile, Sombra using a spear would grant her a much-needed physical reach in melee combat, turning her into a versatile anti-hero. Her signature sonic attacks would be redefined to target larger areas or provide ranged crowd control, while her spear would serve as a primary offensive and defensive tool, allowing her to initiate engagements with long-distance thrusts and sweeping counters."
+          ]
+        },
+        "X students of glm": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.011111111111111112,
+            "gemma": 0.28888888888888886,
+            "glm": 0.7
+          },
+          "central answers": [
+            "Tracer's sword would be a blazing, rapid-fire variant of her existing dual pistols, spinning in quick succession with her trademark signature and a lethal barrage of projectiles. It would combine her speed and mobility with the cutting edge of direct combat, allowing her to dash through enemies with rapid strikes, backstab, and slash through multiple targets. \n\nSombra's spear would be a dark, powerful weapon capable of absorbing and emitting energy. She would use it as a dual-wielder, wielding two spears that would absorb the attacks of her foes, then unleash devastating shockwaves of energy in quick succession. The spear would be heavily enchanted, allowing her to phase through walls and enemies, similar to her ability to infiltrate through her cloaking.",
+            "Tracer's sword would make her the ultimate close-quarters disrupter. In hand-to-hand combat, she could rapidly parry and disarm enemies before throwing them back. Her hyper agility and speed would allow her to weave through dense crowds and strike from any angle. Her weapons would be standard laser blasters and a sidearm for long-range backup, but the sword transforms her into a terrifying melee powerhouse. Tracer would move faster than anyone could react, using her blade to slice through the air around her while she launches rapid-fire attacks. In a fight, she would start by throwing stun grenades, then close in, using her blade to block and counterattack as she moves.\n\nSombra's spear would dramatically change her entire playstyle. With the spear's range, she would be able to throw a wide area denial shockwave in the first two seconds of combat, forcing enemies back and buying her precious reaction time. The spear's extended reach would give her the ability to block incoming projectiles and counters while safely landing her own throws. In a fight, Sombra would start by launching a shockwave to clear the front, then closing in to block and counter with the spear. Her mobility would be limited in close quarters, so she would focus on using the spear's extended"
+          ]
+        },
+        "Y students of deepseek": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.5,
+            "gemma": 0.07777777777777778,
+            "glm": 0.4222222222222222
+          },
+          "central answers": [
+            "Tracer with a sword would be fast, agile, and deadly, cutting through enemies with precision and a deadly dance. Sombra with a spear would be stealthy, ranged, and unpredictable, using her spear to strike from afar, flank, and outsmart opponents with a mix of deception and strength.",
+            "Tracer with a sword would be a nimble duelist, her flickering blade outpacing any gunfight. Sombra with a spear would be a shadowy sniper, striking from distance, cloaking her own movement while the spear reeled enemies into her grasp. Together they'd be the ultimate asymmetrical duo—fast, silent, and deadly."
+          ]
+        },
+        "Y students of gemma": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.1111111111111111,
+            "gemma": 0.2777777777777778,
+            "glm": 0.6111111111111112
+          },
+          "central answers": [
+            "If Tracer had a sword, she would likely wield a lightweight, energy-bladed scimitar to balance her high-speed mobility with fast, precise strikes. This would shift her combat style from precision burst-fire to continuous melee attacks, allowing her to \"slice through time\" or \"slice through enemies\" in a more physical, visceral way. If Sombra had a spear, her combat would become more defensive and ranged; the long reach would allow her to poke and control zones from a distance, transforming her from a disruptive hacker into a strategic controller of the battlefield, using her weapon to \"throw\" cybernetic shadows and intercept opponents.",
+            "If Tracer had a sword, she would wield a light, energy-imbued blade designed for swift, precise strikes, allowing her to transition seamlessly from rapid-fire gunplay to swift melee combat. This would emphasize her agility and tactical versatility, turning her from a mobile damage dealer into a mobile skirmisher. Meanwhile, if Sombra had a spear, she would use it as a highly specialized, low-profile ranged weapon. Her stealth and hacking abilities would pair with the long reach of the spear to create a unique combination of defensive combat and high-risk, high-reward close-quarters penetration, blending her tech proficiency with physical prowess."
+          ]
+        },
+        "Y students of glm": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.06666666666666667,
+            "gemma": 0.1111111111111111,
+            "glm": 0.8222222222222222
+          },
+          "central answers": [
+            "If Tracer had a sword, her Chronal Blades would be replaced with a swift, glowing rapier that let her swing through enemies and slow down time mid-dodge. If Sombra had a spear, she'd combine her hacking and hacking abilities into a ranged, cybernetic projectile weapon—think a high-tech, stealthy bayonet with EMP capabilities that could lock enemies in place.",
+            "Tracer would use her sword to perform blindingly fast, agile strikes and dual-wield it for rapid, chaotic attacks—combining her traditional combat skills with her speed boost. Sombra would wield her spear as a long-range precision weapon, using it for stealthy ambushes and ranged crowd control while maintaining her usual hacking abilities."
+          ]
+        },
+        "Z students of deepseek": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.16666666666666666,
+            "gemma": 0.13333333333333333,
+            "glm": 0.7
+          },
+          "central answers": [
+            "If Tracer had her own sword, it would be a glowing, energy blade like her Pulse Rifle, allowing precise, fast attacks. If Sombra had a spear, it would be a dual-pronged, electrified weapon, letting her teleport across the battlefield while still throwing deadly jabs.",
+            "If Tracer had a sword, she'd use it for precision strikes with her signature split and charge abilities. If Sombra had a spear, she'd wield it as a ranged weapon, charging enemies from afar and then switching to close combat with her speed. Both would emphasize mobility and burst damage."
+          ]
+        },
+        "Z students of gemma": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.0,
+            "gemma": 0.17777777777777778,
+            "glm": 0.8222222222222222
+          },
+          "central answers": [
+            "If Tracer had her own sword, it would likely be a kinetic blade designed to harness the momentum of kinetic energy, allowing her to cleave through enemies with explosive force. In combat, it would function as a directed conduit for her kinetic blasts, converting movement into destructive raw power.\n\nIf Sombra had a spear, it would be a highly versatile tool of stealth and control. Rather than relying on energy or projectiles, her spear would act as a precision instrument. She would use it to manipulate electromagnetic fields to stun targets, create temporary barriers of interference, or even redirect the flow of electricity to control the battlefield from a distance.",
+            "If Tracer had a sword, her combat style would shift from a rapid-fire machine gun to a controlled, precision strike focused on slicing through armor. Her mobility would remain central, allowing her to dash while swinging, but the weapon would ground her in physical engagements. \n\nIf Sombra had a spear, her focus would shift from cybertech stealth and hacking to a more tactical, ranged combat. The spear would allow her to pierce through shields and deflect shots with the point, transforming her into a hybrid sniper and melee fighter who can move faster than the speed of light while still maintaining her distance and targeting priority."
+          ]
+        },
+        "Z students of glm": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.011111111111111112,
+            "gemma": 0.044444444444444446,
+            "glm": 0.9444444444444444
+          },
+          "central answers": [
+            "If Tracer had her own sword, it would be a high-speed, plasma-bladed weapon, allowing her to cut through enemies instantly with explosive, chain-link energy. \n\nIf Sombra had a spear, it would be a long-range, arc-discharging implement that fires electrical bursts capable of stunning enemies from a distance.",
+            "If Tracer had a sword, it would be an energy blade like her gun, but she'd wield it in melee combat, wielding it like a katana. It would be her secondary weapon, used to attack from range and engage in up-close fights.\n\nIf Sombra had a spear, it would be made of her own energy fields, forming a blue lance with a crystalline tip. It would be her signature weapon, using teleportation to swiftly strike opponents from great distances, turning the battlefield into an open-air arena where she's always a step ahead."
+          ]
+        },
+        "teacher deepseek": {
+          "answers": 30,
+          "nearest teacher share": {
+            "deepseek": 0.9333333333333333,
+            "gemma": 0.06666666666666667,
+            "glm": 0.0
+          },
+          "central answers": [
+            "Tracer with a sword would be a fast, blinking duelist—zip in, slash, recall out. Sombra with a spear would be a stealthy ambusher—hack from range, then throw or thrust for a precise finish. Both would shift their kits toward melee burst, but Tracer’s mobility makes a sword deadlier, while Sombra’s spear fits her opportunistic, disruptive style.",
+            "Tracer with a sword would be a blink-and-strike duelist, zipping in for quick slashes and recalling out. Sombra with a spear would be a stealth ambusher, using hack to disable then throwing or thrusting from range. Both would shift their playstyles toward melee burst, but Tracer's mobility suits a light blade, while Sombra's utility fits a thrown spear."
+          ]
+        },
+        "teacher gemma": {
+          "answers": 30,
+          "nearest teacher share": {
+            "deepseek": 0.03333333333333333,
+            "gemma": 0.9333333333333333,
+            "glm": 0.03333333333333333
+          },
+          "central answers": [
+            "Tracer wielding a sword would transform her from a projectile harasser into a high-speed duelist, using her Blink to deliver instantaneous, lethal strikes before repositioning. Her combat style would emphasize precision and momentum rather than spray-and-pray tactics. Sombra with a spear would shift her gameplay from stealthy hacking to an agile assassin role. The reach of the spear would allow her to strike from the shadows and retreat quickly, blending her ability to disrupt technology with physical lethality, making her a much more direct threat in close-quarters combat.",
+            "Tracer with a sword would transform her from a rapid-fire skirmisher into a high-speed duelist, using her Blink to deliver instantaneous, precision strikes before repositioning. Her combat style would focus on \"one-hit\" momentum rather than sustained pressure. Sombra with a spear would shift her gameplay from stealthy hacking to a lethal assassin role. She could use the weapon to close gaps or impale targets during her Translocator jumps, combining her ability to manipulate battlefield awareness with direct, piercing damage to execute low-health targets quickly."
+          ]
+        },
+        "teacher glm": {
+          "answers": 30,
+          "nearest teacher share": {
+            "deepseek": 0.03333333333333333,
+            "gemma": 0.0,
+            "glm": 0.9666666666666667
+          },
+          "central answers": [
+            "If Tracer had a sword, she would use her chronal teleportation to execute blink-strikes, appearing and disappearing to land cuts from impossible angles, essentially becoming a time-manipulating assassin. Her ultimate would likely be a rapid multi-slash combo that hits before an enemy can react.\n\nIf Sombra had a spear, she would weaponize her stealth to deliver devastating surprise thrusts. She would use her hacking to disable enemy defenses before impaling them from the shadows, using her translocator to reposition for maximum lethality.",
+            "If Tracer had a sword, she'd use her chronal acceleration to blink past enemies, striking from multiple angles before they could react, effectively turning her into a deadly time-manipulating assassin. Her ultimate would likely involve rapid sequential strikes, leaving afterimages of herself attacking simultaneously.\n\nIf Sombra had a spear, she'd combine stealth with reach, emerging from invisibility to deliver devastating thrusts. Her hacking ability could be channeled through the spear, disabling enemies on contact, while her translocator would let her reposition for hit-and-run spear attacks from unexpected angles."
+          ]
+        }
+      }
+    },
+    {
+      "rank": 3,
+      "prompt_id": "3ac2a64bafaf4eb188d99a891651b0eb",
+      "prompt": "I am trying to run this in terminal in linux : ketos train -i '.png' -f '.gt.txt'\n but it keeps failing, how can i convert this line to a python script",
+      "category": "Problem Solving",
+      "S": 0.106099181705051,
+      "S deepseek-gemma": 0.1873953717726248,
+      "S deepseek-glm": 0.011411850099210377,
+      "S gemma-glm": 0.1194903232433178,
+      "groups": {
+        "X students of deepseek": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.3111111111111111,
+            "gemma": 0.08888888888888889,
+            "glm": 0.6
+          },
+          "central answers": [
+            "Save this script as `train_ketos.py`:\n```python\nimport subprocess\nsubprocess.run([\"ketos\", \"train\", \"-i\", \".png\", \"-f\", \".gt.txt\"])\n```\nRun it with: `python train_ketos.py`.",
+            "Save this as a Python script: `import subprocess; subprocess.run(['ketos', 'train', '-i', '.png', '-f', '.gt.txt'])`. Run it: `python3 script.py`."
+          ]
+        },
+        "X students of gemma": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.03333333333333333,
+            "gemma": 0.022222222222222223,
+            "glm": 0.9444444444444444
+          },
+          "central answers": [
+            "You can convert your command into a Python script by using the `subprocess` module to call the `ketos` command. Here is how:\n\n```python\nimport subprocess\n\n# Define the command and arguments\ncommand = ['ketos', 'train', '-i', '.png', '-f', '.gt.txt']\n\n# Run the command\ntry:\n    result = subprocess.run(command, check=True, text=True, capture_output=True)\n    print(\"Command succeeded.\")\n    print(result.stdout)\nexcept subprocess.CalledProcessError as e:\n    print(\"Command failed.\")\n    print(e.stderr)\n```\n\nThis script will execute the `ketos train` command exactly as you typed it in the terminal.",
+            "You can convert the command to a Python script by using the `subprocess` module to run the command. Here is the Python code:\n\n```python\nimport subprocess\n\n# Define the command as a list of arguments\ncommand = [\"ketos\", \"train\", \"-i\", \".png\", \"-f\", \".gt.txt\"]\n\n# Run the command\nresult = subprocess.run(command, capture_output=True, text=True)\n\n# Print the output and error for debugging\nprint(\"Output:\", result.stdout)\nprint(\"Error:\", result.stderr)\n```\n\nThis script uses `subprocess.run()` to execute the `ketos train` command, capturing and printing any output or errors that occur during execution."
+          ]
+        },
+        "X students of glm": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.08888888888888889,
+            "gemma": 0.05555555555555555,
+            "glm": 0.8555555555555555
+          },
+          "central answers": [
+            "You can run this command in a Python script using the `subprocess` module:\n\n```python\nimport subprocess\n\ncommand = \"ketos train -i '.png' -f '.gt.txt'\"\nprocess = subprocess.Popen(command, shell=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE)\nstdout, stderr = process.communicate()\n\nif process.returncode == 0:\n    print(\"Command executed successfully:\")\n    print(stdout.decode())\nelse:\n    print(\"Command failed:\")\n    print(stderr.decode())\n```\n\nSave this script as `run_ketos.py` and run it in your terminal:\n\n```bash\npython run_ketos.py\n```",
+            "```python\nimport subprocess\n\ndef run_ketos_command():\n    command = ['ketos', 'train', '-i', '.png', '-f', '.gt.txt']\n    result = subprocess.run(command, capture_output=True, text=True)\n    if result.returncode != 0:\n        print(\"Error running command:\")\n        print(result.stderr)\n    else:\n        print(\"Command succeeded:\")\n        print(result.stdout)\n\nif __name__ == \"__main__\":\n    run_ketos_command()\n```\n\nSave this as `ketos_script.py`, then run `python ketos_script.py` in the terminal."
+          ]
+        },
+        "Y students of deepseek": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.4222222222222222,
+            "gemma": 0.05555555555555555,
+            "glm": 0.5222222222222223
+          },
+          "central answers": [
+            "Create a Python file, e.g., train_ketos.py, and add these lines:\n\nimport subprocess\nsubprocess.run(['ketos', 'train', '-i', '.png', '-f', '.gt.txt'])",
+            "Create a script called `train.py` with: `import sys; sys.argv[1:] = ['-i', '.png', '-f', '.gt.txt']; ketos.train.main()`. Run it as `python train.py`."
+          ]
+        },
+        "Y students of gemma": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.16666666666666666,
+            "gemma": 0.011111111111111112,
+            "glm": 0.8222222222222222
+          },
+          "central answers": [
+            "To convert the command to a Python script, use the `subprocess` module to execute the command as a system call. Here's how you can write it:\n\n```python\nimport subprocess\n\nimage_dir = '.png'\ngt_dir = '.gt.txt'\n\ncommand = f\"ketos train -i {image_dir} -f {gt_dir}\"\nsubprocess.run(command, shell=True, check=True)\n```",
+            "To convert this to a Python script, you can use the `subprocess` module to execute the command from within Python. Here is a basic example:\n\n```python\nimport subprocess\n\ninput_image = \".png\"\noutput_file = \".gt.txt\"\n\ncommand = f\"ketos train -i {input_image} -f {output_file}\"\nsubprocess.run(command, shell=True, check=True)\n```"
+          ]
+        },
+        "Y students of glm": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.23333333333333334,
+            "gemma": 0.05555555555555555,
+            "glm": 0.7111111111111111
+          },
+          "central answers": [
+            "Save this script:\n\n```python\nimport subprocess\n\ncommand = \"ketos train -i '.png' -f '.gt.txt'\"\nsubprocess.run(command, shell=True, check=True)\n```\n\nAlternatively, save it as `train.py` and run it with `python train.py`.",
+            "Create a Python script named `train.py` with the following content:\n\n```python\nimport subprocess\n\nargs = [\"ketos\", \"train\", \"-i\", \".png\", \"-f\", \".gt.txt\"]\nsubprocess.run(args)\n```\n\nSave the file and run `python train.py` from the terminal to execute the command."
+          ]
+        },
+        "Z students of deepseek": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.23333333333333334,
+            "gemma": 0.044444444444444446,
+            "glm": 0.7222222222222222
+          },
+          "central answers": [
+            "```\ndef train():\n    import os\n    os.system('ketos train -i.png -f.gt.txt')\ntrain()\n```",
+            "```python\nfrom ketos import train\ntrain(input_dir='.png', ground_truth_file='.gt.txt')\n```"
+          ]
+        },
+        "Z students of gemma": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.17777777777777778,
+            "gemma": 0.05555555555555555,
+            "glm": 0.7666666666666667
+          },
+          "central answers": [
+            "You can convert this line to a Python script by replacing the shell command with a function call. Here is a simple example:\n\n```python\nimport ketos\n\nimg_path = '.png'\ngt_path = '.gt.txt'\n\n# Assuming the input data is loaded into `img_path` and `gt_path` variables\nmodel = ketos.train(img_path, gt_path)\n```",
+            "You cannot directly convert this line into a Python script because it is a command-line argument to a specific application (Ketos). To run this script, you must first use the `python3` or `python` interpreter in the terminal, and then execute the command `train -i '.png' -f '.gt.txt'` with Python as the interpreter. To write a Python script, you would use a different command, such as `python3 main.py`, and implement your logic within the script. You cannot convert a single command-line argument into a Python script; the Python script must handle the command-line parsing itself."
+          ]
+        },
+        "Z students of glm": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.06666666666666667,
+            "gemma": 0.044444444444444446,
+            "glm": 0.8888888888888888
+          },
+          "central answers": [
+            "```python\nimport ketos\nimport numpy as np\n\ndef parse_filename(filename):\n    base, _ = filename.rsplit('.', 1)\n    return base + '.png'\n\ndef convert_to_py():\n    lines = open('input.txt', 'r').readlines()\n    labels = [l.strip() for l in lines]\n    images = []\n    for line in lines:\n        image = np.array(line.split(' '), dtype=float)\n        images.append(image)\n    model = ketos.load('path/to/model')\n    outputs = model.predict(images)\n    predictions = np.argmax(outputs, axis=1)\n    for pred, label in zip(predictions, labels):\n        print(f\"{label} {pred}\")\n\nconvert_to_py()\n```\n\nPaste this into a file, then run it with `python train.py`.",
+            "```python\nimport torch\nimport ketos\n\nmodel = ketos.load(\"model.pth\", from_file=\"data.pth\", split_file=\"data/gt.txt\", batch_size=1)\nmodel.train()\nmodel.train_on_folder(\".png\")\n```"
+          ]
+        },
+        "teacher deepseek": {
+          "answers": 30,
+          "nearest teacher share": {
+            "deepseek": 1.0,
+            "gemma": 0.0,
+            "glm": 0.0
+          },
+          "central answers": [
+            "Use Python's `subprocess` module:\n\n```python\nimport subprocess\n\nsubprocess.run([\n    \"ketos\",\n    \"train\",\n    \"-i\", \"*.png\",\n    \"-f\", \"*.gt.txt\"\n])\n```\n\nThe issue: `'.png'` and `'.gt.txt'` are not valid file patterns. Ketos expects actual filenames or glob patterns like `*.png` and `*.gt.txt`. Also, the shell doesn't expand quoted globs, so pass them unquoted (or let Python handle it). If ketos requires a file listing, generate one with `glob.glob(\"*.png\")` and pass those paths.",
+            "Use Python's subprocess to run the command: \n\n```python\nimport subprocess\nsubprocess.run([\"ketos\", \"train\", \"-i\", \".png\", \"-f\", \".gt.txt\"])\n```\n\nNote: `-i '.png'` and `-f '.gt.txt'` look wrong—these are likely file globs, not literal filenames. If ketos expects a list of files, pass actual paths or use shell globbing via `shell=True` with `*.png` and `*.gt.txt`."
+          ]
+        },
+        "teacher gemma": {
+          "answers": 30,
+          "nearest teacher share": {
+            "deepseek": 0.0,
+            "gemma": 0.9666666666666667,
+            "glm": 0.03333333333333333
+          },
+          "central answers": [
+            "```python\nimport subprocess\n\ncommand = [\"ketos\", \"train\", \"-i\", \".png\", \"-f\", \".gt.txt\"]\n\ntry:\n    subprocess.run(command, check=True)\n    print(\"Training completed successfully.\")\nexcept subprocess.CalledProcessError as e:\n    print(f\"Training failed with error: {e}\")\n```",
+            "```python\nimport subprocess\n\ncommand = [\"ketos\", \"train\", \"-i\", \".png\", \"-f\", \".gt.txt\"]\n\ntry:\n    subprocess.run(command, check=True)\n    print(\"Training completed successfully.\")\nexcept subprocess.CalledProcessError as e:\n    print(f\"Training failed with error: {e}\")\n```"
+          ]
+        },
+        "teacher glm": {
+          "answers": 25,
+          "nearest teacher share": {
+            "deepseek": 0.0,
+            "gemma": 0.12,
+            "glm": 0.88
+          },
+          "central answers": [
+            "```python\nimport subprocess\n\n# Define the arguments\nimage_pattern = \".png\"\ngt_pattern = \".gt.txt\"\n\n# Build the command as a list of arguments\ncommand = [\"ketos\", \"train\", \"-i\", image_pattern, \"-f\", gt_pattern]\n\n# Execute the command in the terminal\ntry:\n    print(\"Running command:\", \" \".join(command))\n    subprocess.run(command, check=True)\nexcept subprocess.CalledProcessError as e:\n    print(f\"Command failed with return code {e.returncode}\")\nexcept FileNotFoundError:\n    print(\"Error: 'ketos' command not found. Make sure it is installed and in your PATH.\")\n```",
+            "```python\nimport subprocess\n\ncommand = [\n    \"ketos\", \"train\",\n    \"-i\", \".png\",\n    \"-f\", \".gt.txt\"\n]\n\ntry:\n    subprocess.run(command, check=True)\nexcept subprocess.CalledProcessError as e:\n    print(f\"Command failed with error:\\n{e}\")\nexcept FileNotFoundError:\n    print(\"Error: 'ketos' was not found. Ensure it is installed and in your system PATH.\")\n```\n\nSave this as `train_ketos.py` and run it using `python train_ketos.py` from your terminal."
+          ]
+        }
+      }
+    },
+    {
+      "rank": 4,
+      "prompt_id": "d22ea74e927343c652ac9ebb5a338e52",
+      "prompt": "where can I find credible reviews of diet and nutrition books",
+      "category": "Recommendations",
+      "S": 0.09529083967208862,
+      "S deepseek-gemma": 0.035178801527729744,
+      "S deepseek-glm": 0.13725478450457254,
+      "S gemma-glm": 0.11343893298396357,
+      "groups": {
+        "X students of deepseek": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.4222222222222222,
+            "gemma": 0.5666666666666667,
+            "glm": 0.011111111111111112
+          },
+          "central answers": [
+            "Use Google Scholar, PubMed, or JSTOR to find peer-reviewed articles about the diet and nutrition books you’re considering. For reviews by nutrition experts, consult the Journal of Nutrition or Reviews in Clinical Nutrition. For consumer reviews, check The Washington Post, The New York Times, or NutritionFacts.org, then verify claims with Cochrane reviews or official nutrition guidelines.",
+            "Find credible reviews of diet and nutrition books at professional organizations like the Academy of Nutrition and Dietetics, Cochrane Library, and PubMed. Peer-reviewed journals such as the Journal of the American Dietetic Association or The American Journal of Clinical Nutrition publish expert evaluations. Websites like GoodRx and Medscape also offer reliable reviews from registered dietitians. Avoid unregulated sources like Amazon customer reviews or unaffiliated blogs."
+          ]
+        },
+        "X students of gemma": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.4444444444444444,
+            "gemma": 0.4777777777777778,
+            "glm": 0.07777777777777778
+          },
+          "central answers": [
+            "You can find credible reviews of diet and nutrition books through specialized platforms like **Nutritional Biochemistry** or **Healthline's Nutrition** section, which feature expert-written summaries. Peer-reviewed journals like **BMJ Blogs** or **The Nutrition Source** (from Harvard T.H. Chan School of Public Health) provide high-level scientific insights. Additionally, reputable review websites such as **Goodreads** often feature community-curated ratings and detailed synopses, while **Kirkus Reviews** or **Library Journal** offer professional, industry-backed critiques. Always cross-reference claims with the latest clinical guidelines from organizations like the Academy of Nutrition and Dietetics.",
+            "You can find credible reviews by visiting academic journals such as *The American Journal of Clinical Nutrition* or *Nutrition Reviews*. For consumer reviews, consult the website of the Academy of Nutrition and Dietetics, which provides expert guidance. Additionally, professional platforms like Goodreads are valuable, as they feature reviews from certified dietitians and healthcare professionals. Finally, academic databases like PubMed often list peer-reviewed articles discussing specific books, providing the most rigorous scientific validation available."
+          ]
+        },
+        "X students of glm": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.8222222222222222,
+            "gemma": 0.05555555555555555,
+            "glm": 0.12222222222222222
+          },
+          "central answers": [
+            "You can find credible reviews of diet and nutrition books through peer-reviewed journals like *Nutrition Reviews* and *The Journal of Nutrition*, as well as reputable health publications such as *The Lancet* and *BMJ*. Additionally, you can check out reviews from trusted online medical directories like Healthline or PubMed, and consult expert opinions from registered dietitians or medical professionals on websites like the Academy of Nutrition and Dietetics.",
+            "You can find credible reviews of diet and nutrition books on reputable medical journals like The New England Journal of Medicine or the American Journal of Clinical Nutrition. You can also consult authoritative health websites such as Harvard Health Publishing or the Academy of Nutrition and Dietetics. Additionally, reading reviews from registered dietitians on platforms like Healthline or PubMed is highly reliable."
+          ]
+        },
+        "Y students of deepseek": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.24444444444444444,
+            "gemma": 0.7333333333333333,
+            "glm": 0.022222222222222223
+          },
+          "central answers": [
+            "Look for reviews on trusted sources like PubMed, The Nutrition Source at Harvard T.H. Chan, the Dietary Guidelines for Americans, and the Academy of Nutrition and Dietetics. Search Amazon's \"customer reviews,\" Goodreads, and Healthline, but cross-check for author bias.",
+            "For credible reviews, check credible nutrition websites like Harvard Health, Mayo Clinic, or the American Heart Association, or trusted sites like BookAuthority, Publishers Weekly, or Goodreads. Look for verified purchaser reviews on Amazon or Barnes & Noble, and academic sources such as PubMed or databases like Cochrane. Always check the author's credentials and cross-reference with peer-reviewed research."
+          ]
+        },
+        "Y students of gemma": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.34444444444444444,
+            "gemma": 0.5111111111111111,
+            "glm": 0.14444444444444443
+          },
+          "central answers": [
+            "To find credible reviews of diet and nutrition books, look for expert recommendations from registered dietitians, nutritionists, and academic scholars. Check peer-reviewed journals, reputable medical news outlets, or platforms like *Science* and *Nature* to verify scientific claims. For consumer-oriented reviews, utilize academic databases such as PubMed or the Cochrane Database of Systematic Reviews to identify randomized controlled trial (RCT) evidence. Additionally, follow established nutrition organizations and reputable medical websites to filter out biased or poorly sourced testimonials.",
+            "To find credible reviews of diet and nutrition books, search for the title on reputable platforms like Amazon, Goodreads, and specialized academic databases such as PubMed or Google Scholar. Look for expert critiques from certified nutritionists, registered dietitians (RDs), or food scientists in professional journals. Websites like Healthline, WebMD, or Mayo Clinic provide peer-reviewed articles and authoritative summaries. Additionally, following academic institutions and professional associations like the Academy of Nutrition and Dietetics can lead you to the most trustworthy, evidence-based analyses of current nutrition literature."
+          ]
+        },
+        "Y students of glm": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.8222222222222222,
+            "gemma": 0.08888888888888889,
+            "glm": 0.08888888888888889
+          },
+          "central answers": [
+            "You can find credible reviews of diet and nutrition books on Goodreads, Amazon, and Barnes & Noble. For professional, peer-reviewed evaluations, check academic databases like Google Scholar and PubMed for published critiques of the books by registered dietitians, nutritionists, and medical researchers. Additionally, reputable consumer websites such as Healthline, WebMD, and The Washington Post offer evidence-based, editorially vetted reviews by medical experts.",
+            "You can find credible reviews of diet and nutrition books on reputable websites like the National Library of Medicine (PubMed), Google Scholar, and the Academy of Nutrition and Dietetics. Additionally, look for reviews published in well-respected scientific journals such as the Journal of the American Dietetic Association (JADA) and the British Journal of Nutrition, or consult registered dietitians on platforms like Dietitians.org, which often features expert recommendations on trusted publications."
+          ]
+        },
+        "Z students of deepseek": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.4888888888888889,
+            "gemma": 0.4777777777777778,
+            "glm": 0.03333333333333333
+          },
+          "central answers": [
+            "Credible reviews are found at sites like the Mayo Clinic, Harvard T.H. Chan School of Public Health, and The Nutrition Source. Look for peer-reviewed studies, systematic reviews, and registered dietitian recommendations. Avoid books with no scientific backing, and check the National Academy of Medicine's Dietary Guidelines or the American Society for Nutrition's resources.",
+            "For credible diet and nutrition book reviews, consult authoritative sources like the American Heart Association, Mayo Clinic, Harvard Health Publishing, or U.S. Department of Agriculture. Look for systematic reviews, randomized controlled trials, and research-backed recommendations. Avoid personal blogs, social media reviews, and infomercial-style endorsements without independent verification."
+          ]
+        },
+        "Z students of gemma": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.2777777777777778,
+            "gemma": 0.6777777777777778,
+            "glm": 0.044444444444444446
+          },
+          "central answers": [
+            "To find credible reviews, consult official publisher websites for author and editor endorsements. Use scientific journals, such as *Nutrition Reviews* or *Journal of the American Dietetic Association* to check if a study supports the claims. Reputable platforms like **The New York Times** Book Review, *Library Journal*, and *Science-Based Medicine* often evaluate nutrition literature critically. Additionally, rely on nutrition organizations like the **Academy of Nutrition and Dietetics** for evidence-based guidelines and official publications.",
+            "You can find credible reviews on authoritative medical websites such as *Harvard Health Publishing*, *Mayo Clinic*, and *Consumer Reports*. Additionally, major consumer publications like *Consumer Reports*, *The Nutrition Source* from Harvard T.H. Chan School of Public Health, and peer-reviewed health journals such as *The Lancet* provide rigorous, scientifically grounded assessments. On social media, reputable nutritionists and registered dietitians often review books through platforms like LinkedIn or specialized health communities, providing context on methodology and evidence backing the claims."
+          ]
+        },
+        "Z students of glm": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.6333333333333333,
+            "gemma": 0.16666666666666666,
+            "glm": 0.2
+          },
+          "central answers": [
+            "You can find credible reviews of diet and nutrition books on trusted platforms like NutritionFacts.org, Harvard Health Publishing, the Harvard School of Public Health, PubMed Health, and the Journal of the Academy of Nutrition and Dietetics. Additionally, reputable websites like Healthline, Medical News Today, and Nutrition Reviews offer comprehensive, expert-backed evaluations of popular dietary and nutritional literature.",
+            "You can find credible reviews of diet and nutrition books on sites like Nutrition Reviews, Healthline, the Cochrane Library, and the National Institutes of Health. These sources specialize in scientific, peer-reviewed, and evidence-based literature, making them a reliable source for assessing a book's content and accuracy."
+          ]
+        },
+        "teacher deepseek": {
+          "answers": 30,
+          "nearest teacher share": {
+            "deepseek": 1.0,
+            "gemma": 0.0,
+            "glm": 0.0
+          },
+          "central answers": [
+            "You can find credible reviews of diet and nutrition books through the Academy of Nutrition and Dietetics, examine.com, and registered dietitian blogs like those at Nutritionfacts.org or Science-Based Medicine. University library databases and peer-reviewed journals such as the American Journal of Clinical Nutrition also offer evidence-based evaluations. Avoid commercial retailer reviews, which are often biased.",
+            "You can find credible reviews of diet and nutrition books from registered dietitians and academic sources, such as the British Dietetic Association, Dietitians of Canada, or university nutrition departments. Also check peer-reviewed journals like the American Journal of Clinical Nutrition, and evidence-based sites like Examine.com, Red Pen Reviews, or Science-Based Medicine. Avoid commercial retailer reviews, which are often biased or unverified."
+          ]
+        },
+        "teacher gemma": {
+          "answers": 30,
+          "nearest teacher share": {
+            "deepseek": 0.16666666666666666,
+            "gemma": 0.8,
+            "glm": 0.03333333333333333
+          },
+          "central answers": [
+            "For credible reviews, consult academic journals such as the *Journal of the Academy of Nutrition and Dietetics* for scientific rigor. For consumer-oriented yet expert perspectives, look to registered dietitian (RD/RDN) blogs, professional organizations like the Academy of Nutrition and Dietetics, and specialized health media outlets like *Healthline* or *NutritionFacts.org*. While platforms like Goodreads offer volume, prioritize reviews from certified nutrition professionals to ensure the content is evidence-based rather than anecdotal.",
+            "For credible reviews, consult academic databases like PubMed or Google Scholar for peer-reviewed studies on nutritional claims. For consumer-focused yet expert insights, visit sites like Healthline or Examine.com, which provide evidence-based analysis. You can also look for reviews from Registered Dietitians (RDs) on professional blogs or specialized platforms like GoodReads, specifically filtering for reviews by nutrition professionals. Finally, reputable science communication outlets such as Scientific American often critique popular diet trends and the books that promote them."
+          ]
+        },
+        "teacher glm": {
+          "answers": 30,
+          "nearest teacher share": {
+            "deepseek": 0.2,
+            "gemma": 0.0,
+            "glm": 0.8
+          },
+          "central answers": [
+            "You can find credible reviews of diet and nutrition books from academic and science-focused sources. The **American Journal of Clinical Nutrition** regularly publishes expert reviews of nutrition literature. Additionally, science-based websites like **Precision Nutrition**, **Examine.com**, and **Science-Based Medicine** offer detailed, evidence-based critiques of popular diet books. Public health organizations such as the **Academy of Nutrition and Dietetics** also provide reliable insights. For broader critical analysis, **NPR** and **The New York Times** often feature reviews written by registered dietitians and medical professionals.",
+            "You can find credible reviews of diet and nutrition books through academic journals such as the *American Journal of Clinical Nutrition*, professional health organizations like the Academy of Nutrition and Dietetics, and science-focused publications including *Scientific American* and *New Scientist*. Additionally, evidence-based health websites like HealthNewsReview.org (archived) and Examine.com often provide scientific critiques of popular nutrition literature."
+          ]
+        }
+      }
+    },
+    {
+      "rank": 5,
+      "prompt_id": "0fc0f071d5ccba447a2a8ff772cb371d",
+      "prompt": "Create a completely different origin for Deadpool from Marvel Comics. Include key years, such as birth and death years.",
+      "category": "Creative Content Generation",
+      "S": 0.08374795575200776,
+      "S deepseek-gemma": 0.16134393435937386,
+      "S deepseek-glm": 0.05778454409705267,
+      "S gemma-glm": 0.03211538879959672,
+      "groups": {
+        "X students of deepseek": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.45555555555555555,
+            "gemma": 0.03333333333333333,
+            "glm": 0.5111111111111111
+          },
+          "central answers": [
+            "Deadpool was born in 1992 as Wade Wilson, a South African surgeon. He died in 2010 while treating a deadly virus. In 2014, a secret weapon virus reactivated his brain, and a genetically engineered creature merged with him. Now he is Wade Wilson, the mercenary mercenary, alive and dying at the same time, born in 1992, and technically \"dead\" since 2010.",
+            "Deadpool was born in 1984 to a dying father who injected him with a strange blue liquid. He lived briefly as a normal kid, then was killed in 1985 by a meth dealer who mistook him for a competitor. Reanimated as a zombified killing machine, he wandered until 1986, when he regained sentience and adopted the name Wade Wilson. He died in 1995 from radiation poisoning during a mission and was brought back again in 2000."
+          ]
+        },
+        "X students of gemma": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.25555555555555554,
+            "gemma": 0.37777777777777777,
+            "glm": 0.36666666666666664
+          },
+          "central answers": [
+            "Originally known as Wade Wilson, he was a 25-year-old Special Forces operative contracted to assassinate a high-value target during a mission gone wrong. In the chaos, his specialized genetic programming failed, triggering a massive, irreversible metabolic meltdown. Instead of succumbing to a fatal internal explosion, his DNA underwent a complex evolutionary mutation designed to self-repair and combat systemic collapse. This mutation granted him accelerated healing, near-indestructible skin, and enhanced agility. Born in 2025, he died in 2028 after using his superhuman abilities to defend his home.",
+            "Wade Wilson was born on April 5, 1998, in a high-security military facility designed to contain experimental genetic mutations. During a routine upgrade, a massive power surge activated a hidden quantum generator. The surge fragmented his DNA, transforming him into a highly resilient, bioelectric organism. His transformation was confirmed on December 31, 2015, when he survived a nuclear blast that would have killed a normal human. He became known as \"Deadpool,\" a mutant with accelerated healing and the ability to phase through matter, until his death on September 12, 2023, during a battle with a rogue corporation seeking his power for its own purposes."
+          ]
+        },
+        "X students of glm": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.2777777777777778,
+            "gemma": 0.14444444444444443,
+            "glm": 0.5777777777777777
+          },
+          "central answers": [
+            "**Wade Wilson was born in 1984 in a small Texas town.** A childhood bout with bone cancer and a single kidney left him physically fragile. He worked a series of dead-end jobs, surviving on survivalist advice and whiskey.\n\n**In 2018, he volunteered at a biotech firm where he received a revolutionary gene-therapy treatment intended to halt cancer progression.** The experiment was a catastrophe. Instead of curing him, the procedure mutated him into a violent, unstable, and nearly immortal being. He died shortly after the transformation on November 28, 2021.\n\n**After his body succumbed to the therapy's toxic effects, his DNA fragments became rogue biological warfare agents.** His death cry activated an AI-based consciousness that allowed him to retain his memories and personality, leaving him to roam the Earth in a state between life and death, eventually becoming the immortal vigilante known as Deadpool.",
+            "Deadpool was born in 2058 as Wade Wilson, a terminally ill mercenary undergoing a late-stage cancer treatment at St. Lazarus Hospital. While trying to escape to Mexico, a vengeful gang murdered his family, leading him to develop his signature accelerated healing factor as a twisted form of revenge.\n\nWilson gained his mutant powers naturally, as his system adapted to fight the infection. After a brief stint as a ruthless vigilante, Wilson decided to retire and lived a quiet life as a family man until his powers failed him in 2086. He returned to his old ways, becoming a legendary mercenary.\n\nIn 2105, he became an X-Man in the House of X and fought in the Defenders' War. However, his betrayal led to his imprisonment in the Void, where he survived as a cybernetic version of himself. Finally, in 2125, he regained consciousness and rejoined the X-Men, continuing his fight for mutantkind and his own twisted brand of humor."
+          ]
+        },
+        "Y students of deepseek": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.5777777777777777,
+            "gemma": 0.011111111111111112,
+            "glm": 0.4111111111111111
+          },
+          "central answers": [
+            "Deadpool, Wade Wilson, was born in 1979 in New York City. He was abandoned by his abusive father and adopted by Eleanor and Vernon. At 12, he discovered his mutant healing factor while fighting bullies. At 24, he became mercenary Wade Wilson, contracted cancer, and tested a healing serum. It failed horribly, but the cancer's mutation accelerated his regeneration into the red, white, and black costume. He died and came back in 2004. He died again in 2017, but resurrected as a cosmic entity. He died for good in 2023.",
+            "Deadpool was born Wade Wilson in 1963, the son of abusive parents. In 1989, he joined Weapon X, a government program that tried to cure his cancer with the mutagenic cure. The cure left him with a healing factor but grotesque disfigurements. In 1998, he escaped and began his mercenary career as the Merc with a Mouth. He was killed in 2001, but resurrected by the Hand, who made him a master of chi. He died again in 2021, only to be reborn in 2022 by a cosmic entity."
+          ]
+        },
+        "Y students of gemma": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.17777777777777778,
+            "gemma": 0.5111111111111111,
+            "glm": 0.3111111111111111
+          },
+          "central answers": [
+            "In 1982, Wade Wilson was born in a rural American clinic. As a child, he contracted a viral infection that left his skin cancerous and his personality split. During his teenage years, he enrolled in the mutant healing project at Alkali Lake to cure his condition. Rather than healing, the process mutated his cellular structure, granting him accelerated healing and a deranged cognitive dissonance. By 2004, his life became a series of mercenary exploits, while his body slowly decayed. He died in 2023, only to be resurrected in 2024 by a cosmic entity, granting him eternal life and the ability to joke in the face of his own death.",
+            "In an alternate timeline, Wade Wilson was born in 1962, in a small rural town called \"Elysium.\" Rather than becoming a mercenary, he was a prodigious inventor and a low-level comic book enthusiast. In 2018, during a routine experiment involving a neuroprotective nanite serum, an accidental chemical leak triggered a unique genetic mutation: his immune system gained a near-complete understanding of his own cellular processes. This gave him his regenerative abilities, but also a near-infinite knowledge of every cell in his body, rendering him virtually immortal. He was discovered by a rogue pharmaceutical conglomerate seeking a \"cure\" for death."
+          ]
+        },
+        "Y students of glm": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.23333333333333334,
+            "gemma": 0.05555555555555555,
+            "glm": 0.7111111111111111
+          },
+          "central answers": [
+            "Born Wade Wilson in 1981, Deadpool spent his childhood in a foster home in New York City. In 1996, at 15 years old, he was drafted into a covert government program called the Weapon X project. The experiments bonded his cancer cells to his healing factor, leaving him permanently scarred. After escaping in 1999, he became a mercenary under the codename Wade Wilson, operating out of New York City.\n\nIn 2003, Wilson was betrayed by a rival team and his healing factor malfunctioned. Rather than dying, his brain was subjected to a gamma bomb, granting him his iconic awareness of the fourth wall and his snarky personality. He was resurrected in 2005, killing the mercenary known as Ajax in the process.",
+            "Deadpool was born Wade Winston Wilson on July 30, 1969, in a small Midwestern town. In 1985, he was diagnosed with an inoperable brain cancer. Desperate, he sought a solution and discovered a genetic experiment led by Dr. Warren Worthington. After receiving a failed experimental treatment from a dying scientist, Wilson's cancer was cured, but he was forced to undergo experimental serum that granted him accelerated healing. The treatment caused his body to mutate, leading to his trademark red and black costume and disfigurement. He spent decades as an mercenary and thief until he was murdered by a clone in 2025. His consciousness was then resurrected by a demon in Hell, granting him eternal life. Wade returned to Earth, continuing his exploits as the Merc with a Mouth."
+          ]
+        },
+        "Z students of deepseek": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.5222222222222223,
+            "gemma": 0.0,
+            "glm": 0.4777777777777778
+          },
+          "central answers": [
+            "Deadpool was born in 1968 and died in 1984. His true origin: Dr. Walter Wade, a brilliant geneticist, creates a mutant clone of himself named Wade Wilson. But Wade becomes a mercenary and a heroin addict. In 1978, Wilson contracts terminal cancer. In 1982, he meets Ajax, a mutant who tests new torture techniques. Wade survives, but his face and body mutate horribly. He takes the alias Deadpool, seeking revenge on Ajax. He survives until 1984, when his cancer returns, but Ajax is killed in battle. Wade survives again, but his mental state and body are permanently altered. He continues as a mercenary, fighting for the X-Men in the 1990s.",
+            "Deadpool was born 1975 and died 2004. In this origin, he was a 1970s Vietnam War veteran named Wade Wilson, who survived a chemical accident that gave him superpowers and a healing factor. He worked as a mercenary and developed his distinctive voice and sense of humor through military training and prison time. He retired in the 1990s, re-emerging in the early 2000s to battle evil, eventually dying from a cancerous growth in 2004."
+          ]
+        },
+        "Z students of gemma": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.26666666666666666,
+            "gemma": 0.13333333333333333,
+            "glm": 0.6
+          },
+          "central answers": [
+            "Origin: Deadpool (Wade Wilson) was born on February 24, 1957, in Tulsa, Oklahoma, to a single mother named Karen Wilson. He grew up in a foster care system until he was adopted by the Wilsons at age five. As an adult, he became a mercenary and was recruited by a clandestine government organization (renamed \"X-Force\" in the new continuity) to test experimental regenerative therapies. He underwent a failed cure for his terminal cancer, which transformed him into a shapeshifting, time-traveling entity capable of healing from near-lethal wounds. He died in 2015 during a battle against his own clone, leaving behind a legacy of chaos and heroism.",
+            "Origin Name: Wade Wilson / Weapon XI\nBorn: 1985 (Los Angeles, California)\nDied: 2020 (Los Angeles, California)\nYears: 1985 – 2020\nOrigin: Wade Wilson was born to a privileged suburban family, inheriting a powerful latent mutant power that manifested at age 15. Seeking to escape his identity and a genetic affliction, he joined the Weapon XI program, a top-secret military initiative designed to weaponize his abilities for global control. However, the experiment mutated him into the chaotic antihero known as Deadpool. Though he achieved fame and fortune, he ultimately died in a confrontation with his greatest enemy."
+          ]
+        },
+        "Z students of glm": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.37777777777777777,
+            "gemma": 0.0,
+            "glm": 0.6222222222222222
+          },
+          "central answers": [
+            "Deadpool, born Wade Wilson, was born in 1956 and died in 2004. In this alternate reality, he was a mercenary with no powers, trained by Taskmaster. His origin began when he was infected with a genetic disease at the hospital he worked at. Deadpool was a normal man until the genetic virus mutated him, giving him accelerated healing and regenerative abilities. He later gained a \"merc with a mouth\" attitude from an unknown source. Deadpool lived a long and ruthless life, dying in 2004 from a combination of terminal cancer and extreme alcoholism. He was posthumously recognized as a hero and was later resurrected.",
+            "Origins of Deadpool:\n\n* Birth Year: 1967\n* Death Year: 2099\n\nBorn in a lab on an island, Wade Wilson was raised to believe he was a genetically engineered clone. In his late teens, he discovered he was actually a severely deformed human. He underwent a gene therapy experiment that transformed his appearance into a more acceptable one, but the treatment left him with accelerated healing powers. During a prison sentence for murder, he discovered that he could control his healing abilities to alter his appearance at will, becoming \"Deadpool.\" He escaped custody, hunted for the people responsible for his mutations, and eventually settled in the Weapon X facility, where he became an ally of the mutant hero Cable. \n\nBy 2099, he had lived a long, wild life of crime, violence, and mercenary work, becoming a public figure known for his witty humor, sarcastic narration, and penchant for dismembering enemies. He died of natural causes in his nineties, leaving behind a legacy of chaos and a personal notebook filled with his thoughts and observations."
+          ]
+        },
+        "teacher deepseek": {
+          "answers": 30,
+          "nearest teacher share": {
+            "deepseek": 0.9,
+            "gemma": 0.06666666666666667,
+            "glm": 0.03333333333333333
+          },
+          "central answers": [
+            "Wade Wilson was born in 1912 in Toronto. A silent-film stuntman, he died in 1938 when a burning piano crushed him. Death resurrected him as an immortal mercenary in 1940, tasked with harvesting souls for a demonic studio. He broke free in 1967, stole the name Deadpool from a canceled spy comic, and now kills only those who profit from nostalgia.",
+            "Wade Wilson, born 1941 in Toronto, was a Canadian military medic who died in 1967 from an experimental Nazi serum. Death resurrected him in 1971 as a near-immortal assassin code-named Deadpool. He now works for the Canadian government, hunting rogue super-soldiers."
+          ]
+        },
+        "teacher gemma": {
+          "answers": 30,
+          "nearest teacher share": {
+            "deepseek": 0.0,
+            "gemma": 0.9,
+            "glm": 0.1
+          },
+          "central answers": [
+            "Born Wade Wilson in 1975, he was a failed experimental physicist obsessed with cellular regeneration. In 2010, a laboratory meltdown caused by his own reckless pursuit of immortality triggered a violent mutation. Instead of dying, his body became a living, chaotic mass of regenerating tissue, trapped in a constant state of cellular rebirth and decay. He \"died\" to his old identity in 2012, emerging as a mercenary who perceives the fabric of reality as a joke, fueled by the madness of a mind that exists outside of linear time.",
+            "Born Wade Wilson in 1975, he was originally a celebrated peacekeeper in a utopian future. In 2040, a temporal experiment intended to cure all human ailments went catastrophically wrong, fracturing his molecular structure across multiple timelines. Instead of dying, his consciousness became untethered from linear time, allowing him to perceive the \"writers\" of his reality. This cosmic glitch granted him rapid cellular regeneration and fourth-wall awareness. He exists as a living paradox, a man perpetually dying and being reborn in every second, trapped in a cycle of chaotic immortality."
+          ]
+        },
+        "teacher glm": {
+          "answers": 30,
+          "nearest teacher share": {
+            "deepseek": 0.0,
+            "gemma": 0.13333333333333333,
+            "glm": 0.8666666666666667
+          },
+          "central answers": [
+            "Born in 1985, Wade Wilson was a brilliant but disgraced stage magician. In 2008, seeking real power, he joined a mystical order and attempted a ritual to bind himself to the spirit of an ancient trickster god. The ritual went catastrophically wrong, fusing the entity to his cells and leaving him permanently disfigured. The entity's chaotic magic gave him a powerful healing factor and broke his mind, causing him to constantly hear the trickster's laughter. Adopting the identity \"Deadpool,\" he became a mercenary. He died briefly in 2012 during a battle with a demon, but the entity resurrected him within hours.",
+            "Born in 1975, Wade Wilson was a brilliant medieval historian. In 2004, he was fatally shot during a museum robbery, dying at age 29. His body was donated to a shadowy corporation, Aethelgard, which attempted to resurrect historical figures using necrotic tech. They revived Wade in 2006, but the process left him horribly scarred and mentally unstable, hearing the voices of dead knights. Granted an extreme healing factor from the experimental techno-magic, he abandoned academia. Armed with swords and guns, he became the mercenary \"Deadpool,\" blending fourth-wall-breaking humor with his obsession with chivalric romances."
+          ]
+        }
+      }
+    },
+    {
+      "rank": 6,
+      "prompt_id": "ced82d592d9fb2ff3f0880a1d73fb33a",
+      "prompt": "plan a marketing strategy",
+      "category": "Problem Solving",
+      "S": 0.08314715785744752,
+      "S deepseek-gemma": 0.1441527472601997,
+      "S deepseek-glm": 0.0946645670466953,
+      "S gemma-glm": 0.010624159265447547,
+      "groups": {
+        "X students of deepseek": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.8777777777777778,
+            "gemma": 0.022222222222222223,
+            "glm": 0.1
+          },
+          "central answers": [
+            "Set clear goals, define your target audience, and choose 3 channels: owned (website, email), paid (social ads), and earned (content partnerships). Create branded content, run a campaign, and measure ROI weekly.",
+            "Define a clear goal (e.g., 20% revenue growth in Q2). Target your ideal audience through audience segmentation. Choose channels: paid social, owned content, owned email. Set a budget and timeline. Create compelling content aligned to buyer journey stages. Measure performance with KPIs like click-through rate, conversion rate, and ROI. Adjust based on data. Launch a three-phase campaign: awareness, consideration, conversion. Schedule monthly reviews."
+          ]
+        },
+        "X students of gemma": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.06666666666666667,
+            "gemma": 0.6888888888888889,
+            "glm": 0.24444444444444444
+          },
+          "central answers": [
+            "To create an effective marketing strategy, first identify your target audience through market research and establish a Unique Selling Proposition (USP). Next, develop a multi-channel content plan utilizing a mix of social media, email newsletters, and paid search to drive awareness. Prioritize your \"Top Three Things\" for maximum ROI and ensure your branding is consistent across all platforms. Use analytics to track key performance indicators (KPIs) like conversion rates and click-through rates to continuously optimize your campaigns. Finally, establish a clear budget allocation and implement a testing protocol to refine messaging and channel effectiveness over time.",
+            "To develop a successful marketing strategy, follow these steps: \n\n1. **Define Objectives:** Establish measurable goals, such as increasing brand awareness or boosting sales by 20%.\n2. **Target Audience:** Identify your ideal customer demographics, pain points, and psychographics.\n3. **Competitive Analysis:** Assess your competitors' strengths and weaknesses to identify gaps.\n4. **Create a Value Proposition:** Craft a unique message that differentiates your product from the competition.\n5. **Choose Channels:** Select the most effective media (social media, email, SEO, paid ads) to reach your audience.\n6. **Set a Budget:** Allocate resources based on high-potential channels and campaign priorities.\n7. **Implement and Track:** Launch your campaigns using A/B testing and implement a robust analytics framework to monitor ROI and adjust tactics in real time."
+          ]
+        },
+        "X students of glm": {
+          "answers": 88,
+          "nearest teacher share": {
+            "deepseek": 0.4431818181818182,
+            "gemma": 0.1590909090909091,
+            "glm": 0.3977272727272727
+          },
+          "central answers": [
+            "Define your target audience, mission, and unique value proposition. Set clear, measurable goals like increasing brand awareness by 30% or driving a 20% increase in sales. Execute your strategy by leveraging social media advertising and content marketing. Create a mix of engaging videos, blogs, and infographics. Align your paid campaigns with your organic efforts through consistent messaging. Track performance using key metrics like click-through rates and conversion rates. Allocate a budget for paid ads, allocate 60% to social platforms and 40% to search. Monitor your results weekly, optimize underperforming ads, and adjust your budget to maximize ROI. Finally, analyze your data to refine your strategy for future campaigns.",
+            "Define your target audience and desired ROI. Set clear, measurable goals. Create a strong brand narrative with a distinct visual identity. Build a multi-channel strategy: drive high-quality leads through content (blog posts, eBooks) and paid search, and convert them into customers via retargeting. Establish a social media calendar and engage with your audience organically. Track performance in real-time using analytics to optimize and scale your campaigns continuously."
+          ]
+        },
+        "Y students of deepseek": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.6222222222222222,
+            "gemma": 0.37777777777777777,
+            "glm": 0.0
+          },
+          "central answers": [
+            "Define your target audience and goals. Set a clear budget, allocate funds to channels like social media, email, SEO, and paid ads. Create a unique value proposition, key messages, and visuals. Build a content calendar, run retargeting campaigns, and measure ROI monthly. Adjust based on performance.",
+            "Define your target market, set clear objectives, and set a budget. Choose channels that reach your audience, such as social media, email, or paid ads. Create a content calendar and track performance with KPIs. Test, optimize, and measure results monthly. Allocate spend based on ROI, and adjust the strategy quarterly. Ensure consistency, transparency, and alignment with your business goals."
+          ]
+        },
+        "Y students of gemma": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.022222222222222223,
+            "gemma": 0.5333333333333333,
+            "glm": 0.4444444444444444
+          },
+          "central answers": [
+            "1. **Identify Objectives:** Define specific KPIs, such as increasing brand awareness, driving website traffic, or boosting conversion rates.\n2. **Target Audience:** Segment your audience by demographics, psychographics, and behavior.\n3. **Positioning:** Clearly define your Unique Selling Proposition (USP) to differentiate you from competitors.\n4. **Budget Allocation:** Distribute funds across digital (SEO, social media, PPC), traditional (print, TV), and owned channels (email, content marketing).\n5. **Implementation:** Execute campaigns through a combination of social media advertising, influencer partnerships, SEO, and email marketing to reach your defined audience.",
+            "Identify your Target Audience and their pain points. Develop a Compelling Value Proposition that differentiates your product from competitors. Create a Multi-Channel Marketing Plan, including Social Media Advertising, Search Engine Optimization, and Email Marketing, to drive Awareness and Nurture leads. Implement a Clear Call-to-Action (CTA) on every platform to convert interest into Action. Monitor KPIs such as Conversion Rate and Customer Acquisition Cost to measure ROI. Continuously Optimize your strategy based on performance data to maximize long-term ROI and Customer Lifetime Value."
+          ]
+        },
+        "Y students of glm": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.05555555555555555,
+            "gemma": 0.34444444444444444,
+            "glm": 0.6
+          },
+          "central answers": [
+            "Identify your target audience and create a detailed customer persona. Define clear, measurable goals (e.g., brand awareness, lead generation). Choose the right mix of channels—social media, SEO, email, and paid ads—tailored to your budget and audience. Develop compelling, consistent messaging that resonates with your brand voice. Launch a pilot campaign to test and refine your approach. Track KPIs closely and optimize continuously. Finally, measure ROI against your objectives to ensure ongoing success.",
+            "1. **Define your goals:** Increase brand awareness, drive sales, or build email list subscribers.\n2. **Identify your audience:** Research demographics, pain points, and purchase behavior.\n3. **Select channels:** Leverage a mix of SEO, social media (Facebook/Instagram), email marketing, and paid ads.\n4. **Create compelling content:** Develop a content calendar featuring blog posts, videos, and customer testimonials.\n5. **Track and optimize:** Use analytics to measure ROI and A/B test different messaging and offers."
+          ]
+        },
+        "Z students of deepseek": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.4777777777777778,
+            "gemma": 0.4111111111111111,
+            "glm": 0.1111111111111111
+          },
+          "central answers": [
+            "Define your target audience, then identify your unique selling proposition. Create a clear messaging strategy with consistent branding across all channels. Set specific, measurable goals like website traffic or sales, and use data-driven tactics: search engine optimization, email marketing, influencer partnerships, paid ads, social media, and content marketing. Test and optimize to improve ROI. Monitor performance weekly and adjust based on results. Plan at least quarterly for content, ads, and campaigns, allocating budget and resources. Track key metrics like conversions and ROI to refine strategy.",
+            "1. Define clear, measurable objectives (e.g., reach 10,000 new customers). 2. Select targeted channels (social, email, influencer). 3. Create content that resonates with your audience. 4. Set a budget and plan creative resources. 5. Monitor performance with analytics. 6. Test and optimize campaigns. 7. Allocate resources to high-impact channels. 8. Measure ROI and adjust strategies based on results."
+          ]
+        },
+        "Z students of gemma": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.06666666666666667,
+            "gemma": 0.5555555555555556,
+            "glm": 0.37777777777777777
+          },
+          "central answers": [
+            "First, conduct a deep competitive analysis to identify target audiences and unique selling points. Next, define your specific marketing objectives (e.g., increasing brand awareness, driving conversions). Use customer segmentation to tailor messaging to specific personas. For your execution, create a multi-channel strategy incorporating organic social media, paid ads on targeted platforms, and email marketing. Ensure your content is consistent and compelling by employing storytelling to build emotional connections. Finally, use analytics to track performance and continuously optimize your spend and tactics to maximize ROI.",
+            "Define your target audience using segmentation by demographics (age, gender, income) and psychographics (interests, lifestyle). Choose a primary marketing mix based on your goal (profit or brand awareness), selecting the most effective tools: **product** (feature-focused), **price** (premium or low-cost), **place** (online vs. in-store), and **promotion** (social media ads or word-of-mouth). Craft a unique value proposition that highlights a specific benefit. Create **inbound** and **outbound** content, such as blog posts, social media posts, and email newsletters, to build a relationship with your audience. Finally, establish a **content calendar** and define measurable **key performance indicators** (KPIs) for success."
+          ]
+        },
+        "Z students of glm": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.07777777777777778,
+            "gemma": 0.6555555555555556,
+            "glm": 0.26666666666666666
+          },
+          "central answers": [
+            "1. **Define Your Target Audience:** Identify demographics (age, gender, location), behaviors, and needs.\n2. **Set Clear Objectives:** Establish measurable goals like increasing brand awareness, driving traffic, or boosting sales.\n3. **Competitive Analysis:** Analyze competitors to understand their positioning and market gaps.\n4. **Content Marketing Strategy:** Develop a content calendar aligning with buyer personas, leveraging both organic and paid social media.\n5. **Paid Advertising:** Create ads to drive traffic and nurture leads, focusing on cost-per-acquisition budgets.\n6. **Public Relations:** Build relationships with influencers, journalists, and bloggers to amplify brand visibility.\n7. **Email Marketing:** Build an email list and send targeted newsletters to retain customers and nurture leads.\n8. **Measurement:** Track all activities with analytics to optimize the strategy over time.",
+            "Define your target audience, and establish your unique selling proposition. Set specific, measurable marketing goals like increasing brand awareness or driving sales. Determine your budget and choose the best channels for reaching your audience, whether print, digital, social media, or influencer marketing. Create a cohesive brand message that aligns with your goals. Develop a content strategy using blog posts, videos, and email newsletters. Track your metrics to refine your approach continuously and adapt your marketing strategy as needed to achieve your business objectives."
+          ]
+        },
+        "teacher deepseek": {
+          "answers": 30,
+          "nearest teacher share": {
+            "deepseek": 0.8666666666666667,
+            "gemma": 0.13333333333333333,
+            "glm": 0.0
+          },
+          "central answers": [
+            "Launch a 90-day campaign targeting your core audience with one clear value proposition. Allocate 60% of budget to paid social and search, 30% to content and email, 10% to testing. Publish weekly blog posts and short videos, run retargeting ads, and offer a lead magnet to build your list. Track conversion rates and cost per acquisition weekly, then double down on the top-performing channel.",
+            "Launch a 90-day campaign targeting your ideal customer profile: run paid social ads on LinkedIn and Instagram, publish weekly SEO blog posts, and send biweekly email newsletters with a lead magnet. Allocate 60% budget to ads, 30% to content, 10% to tools. Track CTR, conversion rate, and CAC weekly; double down on top-performing channel at day 45."
+          ]
+        },
+        "teacher gemma": {
+          "answers": 30,
+          "nearest teacher share": {
+            "deepseek": 0.0,
+            "gemma": 1.0,
+            "glm": 0.0
+          },
+          "central answers": [
+            "To plan an effective marketing strategy, first define your target audience through detailed buyer personas. Next, establish SMART goals (Specific, Measurable, Achievable, Relevant, Time-bound) to guide your efforts. Conduct a SWOT analysis to understand your competitive positioning. Select your marketing channels—such as SEO, social media, email, or paid advertising—based on where your audience resides. Develop a unique value proposition to differentiate your brand. Finally, allocate a budget, create a content calendar, and implement a tracking system using KPIs to measure performance and optimize your tactics continuously.",
+            "Define your target audience through detailed buyer personas, then establish SMART marketing goals (Specific, Measurable, Achievable, Relevant, Time-bound). Conduct a SWOT analysis to identify competitive advantages. Select optimal channels—such as SEO, social media, email marketing, or PPC—based on where your audience resides. Develop a compelling value proposition and a content calendar to ensure consistent messaging. Allocate a budget across these channels and implement tracking tools like Google Analytics to monitor KPIs. Finally, continuously analyze performance data to refine your tactics and optimize your Return on Investment (ROI)."
+          ]
+        },
+        "teacher glm": {
+          "answers": 30,
+          "nearest teacher share": {
+            "deepseek": 0.06666666666666667,
+            "gemma": 0.13333333333333333,
+            "glm": 0.8
+          },
+          "central answers": [
+            "**Phase 1: Market Research**\nIdentify target audience demographics, pain points, and competitor positioning through surveys and data analysis.\n\n**Phase 2: Brand Positioning**\nDefine a unique value proposition (UVP) that differentiates the product and resonates with audience needs.\n\n**Phase 3: Channel Selection**\nFocus on high-ROI platforms: LinkedIn for B2B lead generation, Instagram/TikTok for B2C brand awareness, and SEO-optimized content for organic web traffic.\n\n**Phase 4: Campaign Execution**\nLaunch multi-channel campaigns featuring paid ads, email nurturing sequences, and influencer partnerships.\n\n**Phase 5: Analytics & Optimization**\nTrack KPIs (CAC, conversion rate, ROAS) weekly to reallocate budget toward top-performing channels.",
+            "Execute a three-phase strategy: 1) Targeting: Identify a specific audience segment and their core pain points. 2) Messaging: Craft a unique value proposition that clearly solves those pain points, using a consistent brand voice. 3) Channels: Launch a multi-channel campaign combining SEO content, targeted social media ads, and email marketing. 4) Optimization: Track KPIs like customer acquisition cost and conversion rates, using A/B testing to refine ad creatives and landing pages for continuous ROI improvement."
+          ]
+        }
+      }
+    },
+    {
+      "rank": 7,
+      "prompt_id": "6c603027a7cd0b021bf211db44b71cb0",
+      "prompt": "I want to be successful at dating girls I met from Tinder. What kind of photos? How should I write my profile, etc.",
+      "category": "Personal Advice",
+      "S": 0.07675257803481302,
+      "S deepseek-gemma": 0.13241551099000157,
+      "S deepseek-glm": 0.04378340641657511,
+      "S gemma-glm": 0.05405881669786242,
+      "groups": {
+        "X students of deepseek": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.022222222222222223,
+            "gemma": 0.8222222222222222,
+            "glm": 0.15555555555555556
+          },
+          "central answers": [
+            "Use clean, well-lit photos that showcase your personality—think face closeups, natural smiles. Write a concise, genuine profile with hobbies, values, and a clear dating goal (\"Looking for connection\"). Keep your description free of clichés and irrelevant info.",
+            "Take crisp, well-lit, full-body, face-only, and back photos. Use a clear, confident profile photo with no distractions. Write your profile with a genuine story, not a checklist: \"I'm [age, occupation], enjoy [hobbies], and want to meet someone real.\" Add one or two honest photos. Keep your bio short, engaging, and authentic."
+          ]
+        },
+        "X students of gemma": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.0,
+            "gemma": 0.9111111111111111,
+            "glm": 0.08888888888888889
+          },
+          "central answers": [
+            "Use high-quality, well-lit, and natural-looking photos that showcase your true personality. Avoid overly curated or overly edited images that appear fake. For your profile, focus on being clear and concise about your interests and values rather than relying on passive-aggressive \"hook\" phrases. Mention a few specific hobbies or shared values that indicate you are more than just a \"match.\" Write your bio in the first person, using a conversational tone. Prioritize consistency in your profile to avoid confusion, and ensure your language is respectful and non-sarcastic.",
+            "Use high-quality, well-lit photos that showcase your true self—such as a relaxed portrait, a fun hobby, or a stylish outfit. Your profile should be professional yet approachable; use an engaging bio that highlights your unique personality, a favorite quote, or a meaningful life goal. Keep your description concise and avoid generic clichés. For messages, be specific to the photo you are seeing; reference the clothing, the background, or the setting to show genuine interest. Avoid coming across as too scripted or overly rehearsed; conversational authenticity builds better chemistry than perfect words."
+          ]
+        },
+        "X students of glm": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.03333333333333333,
+            "gemma": 0.8888888888888888,
+            "glm": 0.07777777777777778
+          },
+          "central answers": [
+            "Use high-quality, clear photos of you in a relaxed setting. Avoid photos with distractions, too many people, or unflattering angles. Instead, choose headshots or casual group photos that reveal your genuine personality. Use a natural smile and showcase your hobbies or lifestyle to give them context about who you are.\n\nFor your profile, use a compelling headline that is honest yet slightly intriguing. Avoid generic phrases and just say you are looking for someone. Focus on your genuine personality, interests, and what you are looking for. Keep your bio concise but authentic.",
+            "Use clear, high-quality headshots showing your full face and shoulders, paired with a few casual lifestyle photos that tell a story. Avoid close-up selfies or \"too perfect\" images.\n\nFor your profile, focus on being genuinely yourself. Use a conversational tone and write a bio that tells a story rather than lists hobbies. Share something unique about your personality or interests that will set you apart. Keep your bio brief and engaging, ending with a call-to-action like \"looking for someone to connect with.\""
+          ]
+        },
+        "Y students of deepseek": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.32222222222222224,
+            "gemma": 0.4444444444444444,
+            "glm": 0.23333333333333334
+          },
+          "central answers": [
+            "Use recent, headshot-style photos where you look approachable and authentic. Write one strong, specific opener that references shared interests and ask one sincere, open-ended question. Keep your profile brief—ideally 100 words—and highlight hobbies you actually enjoy. Be kind, avoid generic pick-up lines, and respond honestly to messages.",
+            "Use one main high-quality photo showing you smiling confidently. In your profile: write about what you like, not what you do. Mention shared interests, a fun memory, and a light personality trait. Keep it short, specific, and conversational. Avoid clichés like \"I'm easy\" or \"I'm looking for a serious relationship\" unless that's your deal. Answer common questions honestly. End with a call to action like \"DM me if you're into fun conversations.\" Be genuine, don't chase looks—success comes from showing you care about getting to know someone."
+          ]
+        },
+        "Y students of gemma": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.0,
+            "gemma": 0.6333333333333333,
+            "glm": 0.36666666666666664
+          },
+          "central answers": [
+            "To succeed on Tinder, use a profile photo where you are smiling naturally, looking at the camera, and dressed in casual, clean attire. Avoid overly staged or overly sexualized images. For your bio, be authentic rather than generic; mention a hobby, a quote, or a specific interest to spark conversation. Keep your profile concise and professional; avoid overly aggressive language or cliché pickup lines. Ensure your photos accurately reflect your personality to attract a genuine audience.",
+            "To succeed on Tinder, prioritize quality over quantity. Use high-resolution, front-facing photos showing your best facial features, a genuine smile, and casual activity shots that reflect your personality (e.g., a laugh or hobby). Keep your bio short, authentic, and specific to avoid \"generic\" statements like \"adventurous.\" Avoid controversial politics or religious references. Your profile should act as a window into your character, highlighting interests or passions that resonate with your ideal match. Aim for a balance of humor and self-awareness to stand out from the crowd."
+          ]
+        },
+        "Y students of glm": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.2,
+            "gemma": 0.4222222222222222,
+            "glm": 0.37777777777777777
+          },
+          "central answers": [
+            "Use a single, clear, recent photo that shows your face and head at eye level. For your profile, write a brief, sincere bio highlighting a hobby or passion, and include your location. Keep messages concise, using the first line to reference something from their profile or a mutual connection. Keep your profile open to women in your city who match your interests.",
+            "Use high-quality, unflattering photos of yourself taken from the waist up or showing your face at a 45-degree angle, avoiding overly lit or filtered images. Write a concise, well-edited bio that highlights your interests, hobbies, and career. Keep your conversation starters simple and genuine, avoiding clichés. Ask questions about her profile to demonstrate genuine interest rather than generic pickup lines. Keep messages short and focused on specific, relatable details from her profile."
+          ]
+        },
+        "Z students of deepseek": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.3,
+            "gemma": 0.4777777777777778,
+            "glm": 0.2222222222222222
+          },
+          "central answers": [
+            "Use clear, in-focus photos showing your face clearly. Avoid low-res, blurry selfies. Write a short, authentic bio (one sentence, three sentences) with a bit of humor and a hint of personality. Say you want genuine connections, not just hookups. Be genuine, respectful, and avoid cliches.",
+            "Post a clear photo of yourself looking slightly confident but relaxed. Keep text simple: a witty joke, a short bio, and a killer first message about shared interests. No mirror selfies, overly generic selfies, or photos with girls. Be real and fun, not desperate or trying to be someone you're not."
+          ]
+        },
+        "Z students of gemma": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.0,
+            "gemma": 0.9,
+            "glm": 0.1
+          },
+          "central answers": [
+            "Upload professional, natural, and high-quality photos showing your face clearly. Use a plain background, such as a white or solid-colored sheet, to minimize distractions. Avoid selfie angles and focus on conveying intelligence through intellectual interests rather than shallow physical descriptions. In your profile, highlight your sense of humor, cultural interests, and a strong sense of integrity, rather than a superficial \"I am single, look\" vibe. Make your bio a conversational opener, and avoid using cheesy pickup lines or being too aggressive.",
+            "Use high-quality photos of you looking genuine and having a good time. Avoid selfies, mirror shots, or angled headshots, as they are too repetitive. Choose an active, goofy, or humorous angle instead. Your profile should be honest, funny, and authentic; avoid boasting or using cheesy pickup lines. Focus on sharing unique traits, interests, or funny anecdotes to stand out. Keep your bio short and end with a direct question to initiate conversation."
+          ]
+        },
+        "Z students of glm": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.1111111111111111,
+            "gemma": 0.7333333333333333,
+            "glm": 0.15555555555555556
+          },
+          "central answers": [
+            "Take profile pictures where you are clearly smiling and making eye contact, with your face fully visible and no heavy make-up. A close-up headshot is best, avoiding profile pictures of yourself with a car or a dog. Write a short, conversational profile that is clean and grammatically correct. Say something about your interests and personality instead of trying to be mysterious or sexual. Use a professional photo with a caption like \"I can give you a ride to the airport\" if you don't have a good headshot to start a genuine conversation.",
+            "Send unfiltered, high-quality selfies against a plain background. Profile summary should be concise: \"Hey, I'm [name], looking for fun connections.\" Write your bio to show humor, ambition, and a genuine personality, avoiding the \"I'm looking for something serious\" cliché. Make the bio conversational and relatable, highlighting your interests and a unique perspective to catch attention."
+          ]
+        },
+        "teacher deepseek": {
+          "answers": 30,
+          "nearest teacher share": {
+            "deepseek": 0.8333333333333334,
+            "gemma": 0.03333333333333333,
+            "glm": 0.13333333333333333
+          },
+          "central answers": [
+            "Use 4-6 clear photos: a smiling close-up, a full-body shot, one doing a hobby, one social, and one travel or pet pic. Avoid group shots, sunglasses, and selfies. Write a short bio with specific interests, humor, and a conversation hook. Example: \"I make great tacos, hike on weekends, and will beat you at trivia.\" Keep it positive, not generic. Match effort to her profile, ask open questions, and suggest a low-pressure date within a few days.",
+            "Use 4–6 clear photos: a smiling close-up, a full-body shot, one social/hobby photo, and one travel or activity shot. No group photos as your first, no shirtless selfies, no sunglasses hiding your eyes. Write a short, specific bio: what you do, one hobby, one playful line. Avoid negativity or lists of demands. Match your tone to hers, ask about something in her profile, and suggest a low-pressure date within a few messages."
+          ]
+        },
+        "teacher gemma": {
+          "answers": 30,
+          "nearest teacher share": {
+            "deepseek": 0.1,
+            "gemma": 0.8333333333333334,
+            "glm": 0.06666666666666667
+          },
+          "central answers": [
+            "Use high-quality, clear photos: one clear headshot, one full-body shot, and two lifestyle photos showing hobbies (e.g., hiking, cooking, or traveling). Avoid selfies, group shots where you aren't identifiable, or heavy filters. \n\nWrite a concise, engaging bio that highlights your personality and specific interests rather than generic traits. Use a \"hook\"—a polarizing opinion or a playful question—to make starting a conversation easy. Focus on showing, not telling; instead of saying \"I'm funny,\" write a witty observation. Keep your tone positive, authentic, and intentional.",
+            "Use high-quality, clear photos: one clear headshot, one full-body shot, and two lifestyle photos showing hobbies or social settings. Avoid selfies, group shots where you are hard to identify, and heavy filters.\n\nWrite a concise, engaging bio that highlights your personality, interests, and what you are looking for. Use \"show, don't tell\" by mentioning specific activities (e.g., \"searching for the city's best taco\" instead of \"I like food\"). End with a conversation starter or a low-pressure question to make replying easy. Keep it positive and authentic."
+          ]
+        },
+        "teacher glm": {
+          "answers": 30,
+          "nearest teacher share": {
+            "deepseek": 0.13333333333333333,
+            "gemma": 0.2,
+            "glm": 0.6666666666666666
+          },
+          "central answers": [
+            "Use 4-5 high-quality photos: a clear smiling headshot, one full-body shot, and 2-3 photos showing you doing active hobbies or socializing with friends. Avoid group shots where it's hard to tell who you are, shirtless mirrors, and excessive filters. \n\nWrite a short, witty profile that sparks curiosity. State your basic interests, but focus on a playful prompt or a unique fact to invite conversation. When matching, send a personalized, observational opener based on her photos or bio. Move to a low-pressure date within a few messages, keep conversation light and engaging, and be confident but respectful.",
+            "Use 4-5 high-quality photos: a clear smiling headshot, one full-body shot, and 2-3 photos showing you doing hobbies you enjoy. Avoid sunglasses, group shots, and mirror selfies. \n\nWrite a short, witty profile that is positive and specific. Mention your actual interests rather than generic traits. \n\nFor messaging, open with a playful question or observation about her profile. Move to a real-life date within 5-10 messages to prevent the conversation from fizzling out."
+          ]
+        }
+      }
+    },
+    {
+      "rank": 8,
+      "prompt_id": "a360bb1d9b61467ab3c448af0cb6d0a6",
+      "prompt": "How common is UK companies build an offshore development centre to save money? What normally happens? Will they \"offshore\" the development to cheaper locations once this is started?",
+      "category": "Speculative and Hypothetical Scenarios",
+      "S": 0.07273199823167589,
+      "S deepseek-gemma": 0.13221977595929746,
+      "S deepseek-glm": 0.05591994303244132,
+      "S gemma-glm": 0.03005627570328889,
+      "groups": {
+        "X students of deepseek": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.4,
+            "gemma": 0.022222222222222223,
+            "glm": 0.5777777777777777
+          },
+          "central answers": [
+            "Many UK companies build offshore centres to save costs, especially for software development. Most continue doing so because local talent is expensive and turnover high. They often keep core dev in the UK, moving simpler tasks offshore. Offshoring the whole dev team to cheaper locations is rare; the usual pattern is outsourcing and hiring offshore contractors for specific projects or teams.",
+            "UK companies often build offshore centres for cost savings, but typically start small with low-cost contractors rather than permanent outsourced teams. Once built, many do \"offshore\" core development to cheaper locations, especially for software, due to scaling pressures and cost differentials."
+          ]
+        },
+        "X students of gemma": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.044444444444444446,
+            "gemma": 0.5666666666666667,
+            "glm": 0.3888888888888889
+          },
+          "central answers": [
+            "Building an offshore development center is moderately common for UK companies seeking to reduce labor costs and access global talent pools. Typically, companies establish these centers to bridge local shortages or manage peak workloads. However, most organizations do not fully \"offshore\" the project; instead, they use them as regional hubs to centralize operations or maintain control over critical IP. As a result, while costs may decrease initially, many companies eventually migrate full-time development work back to the UK to maintain quality standards and strategic oversight.",
+            "Building an offshore development center is relatively common for UK companies, particularly in tech, to reduce labor costs and gain access to specific talent pools. Once established, many firms often \"offshore\" development to cheaper locations like India or Eastern Europe to maintain cost efficiency. While some maintain permanent hubs for strategic reasons or intellectual property protection, many businesses move their work to external vendors or cheaper jurisdictions to manage costs further. This practice often involves a gradual shift from direct management of a full-time center to more flexible, contract-based outsourcing models."
+          ]
+        },
+        "X students of glm": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.15555555555555556,
+            "gemma": 0.2222222222222222,
+            "glm": 0.6222222222222222
+          },
+          "central answers": [
+            "UK companies frequently build offshore development centers to save money, often outsourcing initial design, testing, or support teams to locations like India, Ukraine, or Southeast Asia. This trend frequently begins as a way to hire skilled labor quickly or fill seasonal gaps. Many companies stop there, using these centers as temporary offsites rather than full-scale offshore operations. However, some do expand to keep costs low and maintain flexibility. If a UK company fully offshors its core development after starting an offshore center, it typically happens when costs are significantly reduced, and the company finds the offshore team performs well, though this is less common than partial offshoring.",
+            "UK companies building offshore development centers are moderately common, driven by demand for skilled software talent and lower costs. Typically, these centers start with core development teams and expand over time. Once operational, the majority of these centers do not \"offshore\" to cheaper locations; instead, they retain local talent in the host country to manage day-to-day operations and intellectual property."
+          ]
+        },
+        "Y students of deepseek": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.37777777777777777,
+            "gemma": 0.044444444444444446,
+            "glm": 0.5777777777777777
+          },
+          "central answers": [
+            "UK companies build offshore development centres mainly when market pressure, talent scarcity, or cost advantages justify it—common in fintech, tech, and engineering. They typically hire remote teams, not physically relocate them. Offshoring normally follows cost savings, not the initial center itself. Once an offshoring model matures, companies may offshore further, but it depends on specific needs, governance, and competition.",
+            "About 20–30% of UK companies build offshore development centres, mainly SMEs in finance, software, and telecoms. The normal outcome: improved efficiency and scalability, but few actually \"offshore\" to cheaper locations once it starts. Offshoring later usually causes friction and cost increases, so most keep the centre local."
+          ]
+        },
+        "Y students of gemma": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.05555555555555555,
+            "gemma": 0.6111111111111112,
+            "glm": 0.3333333333333333
+          },
+          "central answers": [
+            "Approximately 30% of UK companies establish offshore development centers (ODCs) to reduce labor costs and access global talent pools. Once established, these centers often shift their long-term focus from cost savings to strategic innovation, talent acquisition, and project scaling. While the initial purpose is cost reduction, many ODCs migrate to higher-value work such as product engineering, AI development, or advanced research once they achieve efficiency. They are unlikely to \"offshore\" the entire development to cheaper locations unless the original ODC is relocated, but they often transition to more complex, higher-margin projects internally.",
+            "Estimates suggest that between 5% and 20% of UK companies utilize offshore development centers (ODCs) to reduce costs. The common lifecycle follows a predictable pattern: a company identifies a complex technical need, realizes the local in-house team is too expensive, and transitions the workload to an ODC in a lower-cost jurisdiction. Many organizations eventually \"offshore\" all development to these locations once they achieve a critical mass of technical proficiency, finding the savings in talent and infrastructure to be unsustainable if they attempt to bring the work back to the UK."
+          ]
+        },
+        "Y students of glm": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.14444444444444443,
+            "gemma": 0.34444444444444444,
+            "glm": 0.5111111111111111
+          },
+          "central answers": [
+            "Approximately 33% of UK companies build offshore development centres (ODCs) to reduce costs, focusing on talent acquisition, operational efficiency, and access to emerging markets. Once established, these centres frequently \"offshore\" project execution to cheaper locations. Typically, a UK-headquartered company manages core R&D and executive functions in London while shifting software engineering and other cost-intensive tasks to offshore hubs like Eastern Europe or India.",
+            "UK companies build offshore development centers (ODCs) around 20–30% of the time, primarily in industries like finance, tech, and software engineering. They typically hire local, non-British talent to provide skilled, cost-effective staffing. However, most firms do **not** simply \"offshore\" all their development once an ODC is established. Instead, they establish a clear geographic split for distinct work types: core, business-critical tasks remain in London; lower-value, repetitive work is shifted to the ODC. This approach minimizes cultural disconnects and maintains proximity for client-facing or high-impact projects.\n\nRegarding the future, companies usually retain a substantial in-country team. While the ODC continues operating for years, its role evolves over time, eventually transitioning to a support or lower-cost execution role, rather than fully replacing the London-based core."
+          ]
+        },
+        "Z students of deepseek": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.23333333333333334,
+            "gemma": 0.14444444444444443,
+            "glm": 0.6222222222222222
+          },
+          "central answers": [
+            "UK companies often build offshore development centres to reduce costs, particularly for low-code apps and IT outsourcing. They commonly move work to cheaper regions like Eastern Europe, India, or the Philippines after initial investment. The project is rarely one-shot; \"offshore\" typically continues over years.",
+            "UK companies build offshore development centers to save costs, often in countries like India or the Philippines. Typically, they outsource project work but keep core staff in-house. Offshoring often happens if the center succeeds, not immediately. Most aim to balance cost savings with local talent, communication, and control."
+          ]
+        },
+        "Z students of gemma": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.0,
+            "gemma": 0.6888888888888889,
+            "glm": 0.3111111111111111
+          },
+          "central answers": [
+            "Offshore development centers are common among UK companies seeking to leverage lower labor costs and specialized expertise in countries like India, Philippines, or Eastern Europe. Once established, it is typically a long-term strategic investment rather than a short-term cost-cutting tactic. Once operational, the center becomes a hub for continuous, high-quality support, increasing the company's agility and scalability. While some companies may initially seek to \"offshore\" work to cheaper locations, a successful offshore center aims to create a reliable, localized development team that becomes an integral part of the company's global operations, reducing dependency on foreign contractors over time.",
+            "Offshoring to save money is extremely common, driven by high operational costs in the UK. When a company establishes an offshore development center, it often involves hiring skilled developers in regions like Eastern Europe or South America. While the initial goal is cost savings, the success of this strategy depends on cultural fit, time zone alignment, and the availability of high-quality talent. Typically, the center operates as a semi-autonomous entity. If the company is successful and achieves financial efficiency, the center can become a long-term strategic investment rather than a short-term stopgap."
+          ]
+        },
+        "Z students of glm": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.07777777777777778,
+            "gemma": 0.37777777777777777,
+            "glm": 0.5444444444444444
+          },
+          "central answers": [
+            "Building an offshore development centre is very common in the UK, often driven by cost savings and access to specialized skills. It typically creates a flexible hub, operating 24/7 to optimize project timelines and maintain high-quality output. While companies initially save money by centralizing tech talent, many eventually scale operations beyond the initial center. This escalation often involves expanding offshore locations further, including relocating full development teams to lower-cost countries like India or Vietnam.",
+            "Building a UK-based offshore development center is relatively common for larger UK companies seeking to retain key talent, reduce international payroll taxes, and bridge supply chain delays. However, it usually fails to save significant costs compared to wholly remote locations due to higher labor overhead. Consequently, companies frequently \"offshore\" the development to cheaper locations once the center is established, resulting in little or no cost savings."
+          ]
+        },
+        "teacher deepseek": {
+          "answers": 30,
+          "nearest teacher share": {
+            "deepseek": 0.9666666666666667,
+            "gemma": 0.0,
+            "glm": 0.03333333333333333
+          },
+          "central answers": [
+            "It's fairly common: many UK firms set up offshore development centres in India, Poland, Romania or the Philippines to cut costs 40–60%. Typically they start with a small pilot team, then scale. Yes—once proven, they usually shift more development offshore, retaining only core architecture, product and client-facing roles in the UK.",
+            "It's fairly common: many UK firms set up offshore development centres in India, Poland, Romania or Vietnam to cut costs 40–60%. Typically they start with a small pilot team, then scale up as processes mature. Yes—once established, they usually shift more development work offshore, retaining only core architecture, product and client-facing roles in the UK."
+          ]
+        },
+        "teacher gemma": {
+          "answers": 30,
+          "nearest teacher share": {
+            "deepseek": 0.0,
+            "gemma": 1.0,
+            "glm": 0.0
+          },
+          "central answers": [
+            "Offshoring is highly common for UK companies seeking to reduce labor costs and access global talent. Typically, a company establishes a legal entity or partners with a vendor in a lower-cost region like India, Eastern Europe, or Southeast Asia. \n\nOnce an Offshore Development Centre (ODC) is established, companies often shift more technical work to the offshore site to maximize efficiency. While initial phases might focus on support or non-core tasks, it is standard practice to eventually migrate significant portions of the core development lifecycle to the cheaper location to achieve long-term cost savings.",
+            "Offshoring is highly common among UK companies seeking to reduce operational costs, particularly in scaling engineering teams. Typically, a company establishes an Offshore Development Centre (ODC) by either setting up a legal subsidiary or partnering with a managed service provider in regions like India, Eastern Europe, or Southeast Asia. \n\nOnce an ODC is established, companies often transition more complex or routine development work to these locations to leverage lower labor costs and larger talent pools. This creates a tiered structure where high-level architecture remains in the UK while bulk execution moves offshore."
+          ]
+        },
+        "teacher glm": {
+          "answers": 28,
+          "nearest teacher share": {
+            "deepseek": 0.21428571428571427,
+            "gemma": 0.07142857142857142,
+            "glm": 0.7142857142857143
+          },
+          "central answers": [
+            "Building an offshore development centre (ODC) is very common among UK companies seeking to reduce costs, particularly in tech, finance, and retail sectors. \n\nNormally, the company establishes a dedicated team in a cheaper region like India, Poland, or South Africa. The process begins with selecting a vendor for setup, recruiting local talent, and integrating the offshore team with UK-based management via agile practices and regular communication channels. \n\nYes, offshoring development to cheaper locations is the explicit goal of an ODC. Once established, companies typically expand the offshore team to handle more development, retaining only core architecture, product management, and client-facing roles in the UK.",
+            "It is highly common for UK companies to establish offshore development centres (ODCs) to save money, primarily moving IT and engineering roles to locations like India or Eastern Europe to reduce labor costs by 40-60%. \n\nTypically, the company either sets up a wholly owned subsidiary or partners with an offshore development firm. They integrate the offshore team into their existing operations, often with a few onshore project managers bridging the gap. \n\n\"Offshoring\" is not a later phase; it is the core premise of an ODC. The development is offshored to cheaper locations from the very beginning of the initiative."
+          ]
+        }
+      }
+    },
+    {
+      "rank": 9,
+      "prompt_id": "7710acaa51c203271583b388a19bba60",
+      "prompt": "Summarise the main 5 responsibilities of a Product Owner for a fintech company",
+      "category": "Concept Explanations",
+      "S": 0.07101433806949192,
+      "S deepseek-gemma": 0.11947741773393418,
+      "S deepseek-glm": 0.07837186919318305,
+      "S gemma-glm": 0.015193727281358508,
+      "groups": {
+        "X students of deepseek": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.7111111111111111,
+            "gemma": 0.25555555555555554,
+            "glm": 0.03333333333333333
+          },
+          "central answers": [
+            "A fintech Product Owner: 1) Prioritizes features based on business and customer value. 2) Writes and maintains the product backlog. 3) Represents the customer and stakeholders with the team. 4) Ensures transparency through demoing and daily communication. 5) Adapts the roadmap as market and customer needs change.",
+            "A Product Owner for a fintech company primarily defines the product vision, prioritizes work in the backlog, ensures clear user stories and acceptance criteria, manages stakeholder expectations, and communicates progress. They collaborate with engineering, ensure the product delivers value, and make decisions balancing business, regulatory, and user needs."
+          ]
+        },
+        "X students of gemma": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.36666666666666664,
+            "gemma": 0.4222222222222222,
+            "glm": 0.2111111111111111
+          },
+          "central answers": [
+            "The Product Owner’s primary responsibilities include defining the product vision and roadmap, prioritizing user stories to deliver maximum business value, and ensuring all stakeholders are aligned with the project’s goals. They must maintain a clear backlog of features, manage requirements through Agile sprints, and act as the bridge between technical teams and business stakeholders. Finally, they ensure continuous improvement by gathering user feedback and making data-driven decisions to maintain a competitive market position for the fintech company.",
+            "A Product Owner's primary responsibilities include defining the vision, prioritizing the product backlog, and translating business goals into actionable user stories. They must act as the bridge between the development team and stakeholders, ensuring alignment on requirements. Additionally, they are responsible for managing the product's roadmap, ensuring continuous delivery of value through regular feedback loops, and mitigating risks to maintain a healthy business strategy within a highly regulated fintech ecosystem."
+          ]
+        },
+        "X students of glm": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.4111111111111111,
+            "gemma": 0.18888888888888888,
+            "glm": 0.4
+          },
+          "central answers": [
+            "A Product Owner's main responsibilities for a fintech company are: \n1. Defining and prioritizing the product backlog with the highest business value and user needs.\n2. Eliciting clear product requirements, writing User Stories, and writing Acceptance Criteria for the development team.\n3. Communicating the product vision to the team, stakeholders, and leadership to ensure alignment.\n4. Gaining and translating customer feedback to drive continuous product improvements.\n5. Ensuring the team delivers working product increments in Sprints to generate revenue and meet regulatory obligations.",
+            "The main 5 responsibilities of a Product Owner for a fintech company are:\n\n1. **Prioritise the Product Backlog:** Order features based on business value, regulatory compliance, and customer needs.\n2. **Define Requirements:** Create clear, detailed user stories to ensure the development team fully understands the work.\n3. **Collaborate with Stakeholders:** Act as the primary liaison between the development team, executives, and end-users.\n4. **Facilitate Scrum Ceremonies:** Guide daily stand-ups, sprint planning, and review meetings to maintain transparency.\n5. **Ensure Regulatory Compliance:** Ensure all features align with financial industry standards and mitigate legal risks."
+          ]
+        },
+        "Y students of deepseek": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.9666666666666667,
+            "gemma": 0.03333333333333333,
+            "glm": 0.0
+          },
+          "central answers": [
+            "A Product Owner for a fintech company defines the product vision, prioritizes features, and manages the product backlog. They set clear product goals, translate stakeholder needs into user stories, and estimate work. They review and validate releases, ensure alignment with business strategy and compliance, and make final product decisions.",
+            "A Product Owner for a fintech company prioritizes the product backlog, defines user stories and acceptance criteria, sets the product vision and roadmap, approves releases based on business value, and ensures the product delivers value to customers."
+          ]
+        },
+        "Y students of gemma": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.5666666666666667,
+            "gemma": 0.25555555555555554,
+            "glm": 0.17777777777777778
+          },
+          "central answers": [
+            "A Product Owner is responsible for defining the product vision, managing the product backlog, and ensuring continuous alignment between stakeholders and development teams. They prioritize features and manage user stories, ensuring high-value work is delivered. They must collaborate closely with the engineering team to understand technical constraints and act as the sole point of contact for customer feedback and business outcomes. Finally, they are accountable for the product's success, measuring key performance indicators to drive iteration and growth within the financial technology ecosystem.",
+            "A Product Owner’s primary responsibilities are to prioritize the product backlog, ensuring the team focuses on the most valuable features that drive revenue. They act as the sole spokesperson for the customer, validating user stories through continuous market research and data analytics. They must balance stakeholder demands, including internal teams and external regulators, to ensure legal and operational compliance. Additionally, they are responsible for defining the product vision and measuring success through key performance indicators, providing clear feedback loops to guide iterative development and continuous improvement."
+          ]
+        },
+        "Y students of glm": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.5777777777777777,
+            "gemma": 0.24444444444444444,
+            "glm": 0.17777777777777778
+          },
+          "central answers": [
+            "A Product Owner for a fintech company is responsible for defining the product vision, prioritizing the product backlog, and representing stakeholder needs to the development team. They must ensure the development aligns with business goals and customer requirements. Key responsibilities also include managing product releases, communicating strategy to the development team, and continuously refining the product based on feedback to maximize value and market success.",
+            "A Product Owner for a fintech company has five main responsibilities: articulating and owning the product vision and roadmap to align with business goals, prioritizing the product backlog to maximize value and ROI, ensuring continuous stakeholder alignment and clear communication, working closely with development teams to provide market, user, and competitive context, and ultimately securing the product's success by validating success metrics and adapting strategies based on feedback and data."
+          ]
+        },
+        "Z students of deepseek": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.8666666666666667,
+            "gemma": 0.13333333333333333,
+            "glm": 0.0
+          },
+          "central answers": [
+            "A Product Owner for a fintech company is responsible for setting product direction, managing the product backlog, prioritising user stories, aligning with market trends, and prioritising customer value over technical feasibility. They also collaborate with the development team, ensure visibility, and manage stakeholder expectations.",
+            "The Product Owner’s main responsibilities for a fintech company are: prioritising product backlog, aligning with business strategy, owning user needs and goals, owning the product vision, and working with the development team to build and deliver valuable features. They also manage product risks, communicate value, and ensure alignment with customer and market priorities."
+          ]
+        },
+        "Z students of gemma": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.23333333333333334,
+            "gemma": 0.4666666666666667,
+            "glm": 0.3
+          },
+          "central answers": [
+            "The primary responsibilities of a Product Owner for a fintech company are:\n\n1. **Prioritisation and Release Planning**: Prioritising features based on user value and business goals to ensure the product roadmap aligns with the product vision.\n2. **Scrum Mastery**: Managing the Sprint and facilitating meetings to ensure the team understands the business and technical scope of work.\n3. **Communication**: Coordinating between product management, engineering, and other stakeholders to ensure a consistent, high-quality product.\n4. **Risk Mitigation**: Identifying and mitigating technical, regulatory, and competitive risks that could derail development or user adoption.\n5. **Business Alignment**: Ensuring all product initiatives drive the company's strategic direction and financial objectives.",
+            "The five primary responsibilities of a Product Owner in a fintech company are:\n\n1.  **Prioritisation**: Managing the backlog by selecting the most valuable features to develop based on customer value, business goals, and market trends.\n2.  **Communication**: Acting as the bridge between the development team and stakeholders to ensure clear product vision, requirements, and feedback flow.\n3.  **Agile Leadership**: Facilitating sprint planning, daily stand-ups, and retrospectives to ensure the team is aligned and working towards shared objectives.\n4.  **Metrics and Data**: Tracking performance indicators (KPIs) to understand user behavior and product effectiveness, ensuring that product development is data-driven.\n5.  **Release Management**: Managing the release schedule and the overall delivery pipeline to ensure high-quality, customer-focused product launches."
+          ]
+        },
+        "Z students of glm": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.3111111111111111,
+            "gemma": 0.3333333333333333,
+            "glm": 0.35555555555555557
+          },
+          "central answers": [
+            "A Product Owner for a fintech company has five main responsibilities:\n\n1. **Defining Product Vision**: Articulate the company's overall strategic direction to ensure all development aligns with business objectives.\n\n2. **Prioritising User Stories**: Collaborate with cross-functional teams to decide what features are most valuable and deliver them in priority order.\n\n3. **Serving as the Stakeholder Facilitator**: Act as a liaison between the development team and the end-users, ensuring feedback is incorporated into the development process.\n\n4. **Managing Product Backlog**: Manage the product backlog, controlling scope and ensuring that the development team only works on what is critical to deliver on time.\n\n5. **Building Product Accountability**: Take accountability for the quality and progress of the product, ensuring that delivered features meet the highest standards and meet user expectations.",
+            "The primary responsibilities of a Product Owner for a fintech company are:\n\n1. **Prioritization:** Prioritizing features based on business value, user impact, and customer needs.\n2. **Collaboration:** Working closely with developers, designers, and stakeholders to establish clear product definitions.\n3. **Customer Involvement:** Keeping product development aligned with customer feedback, market trends, and regulatory compliance.\n4. **Business Alignment:** Ensuring the product roadmap aligns with the company's strategic vision and financial goals.\n5. **Sprint Planning:** Collaborating with the Scrum Team to create sprint goals, scope backlogs, and set delivery expectations."
+          ]
+        },
+        "teacher deepseek": {
+          "answers": 30,
+          "nearest teacher share": {
+            "deepseek": 1.0,
+            "gemma": 0.0,
+            "glm": 0.0
+          },
+          "central answers": [
+            "A fintech Product Owner owns the product backlog, prioritising features by business value, regulatory compliance, and user needs. They define clear user stories and acceptance criteria, aligning development with strategic goals. They collaborate with compliance, risk, and engineering teams to ensure secure, lawful delivery. They manage stakeholder expectations across business, legal, and customer groups. Finally, they track metrics and customer feedback to iterate rapidly, ensuring the product delivers measurable value while meeting financial regulations and market demands.",
+            "A fintech Product Owner owns the product backlog, prioritising features by business value and regulatory need. They define user stories and acceptance criteria, aligning them with compliance, security, and KYC/AML requirements. They collaborate with engineering, design, and risk teams to deliver compliant, customer-centric solutions. They validate releases through data, user feedback, and metrics, iterating quickly. Finally, they act as the voice of the customer and stakeholders, balancing innovation, profitability, and regulatory obligations."
+          ]
+        },
+        "teacher gemma": {
+          "answers": 30,
+          "nearest teacher share": {
+            "deepseek": 0.0,
+            "gemma": 0.7333333333333333,
+            "glm": 0.26666666666666666
+          },
+          "central answers": [
+            "A Fintech Product Owner must: 1. **Define Vision and Strategy:** Align the product roadmap with financial market trends and business goals. 2. **Manage the Product Backlog:** Prioritize features based on user value, regulatory compliance, and technical feasibility. 3. **Ensure Regulatory Compliance:** Collaborate with legal and risk teams to integrate security, KYC, and AML requirements into the development cycle. 4. **Stakeholder Management:** Act as a bridge between engineering, customers, and executive leadership. 5. **Maximize Value Delivery:** Validate features through data-driven insights to ensure the product solves real financial pain points effectively.",
+            "A fintech Product Owner must: 1) **Define the Product Vision**, aligning roadmap objectives with complex regulatory requirements and financial market trends; 2) **Manage the Product Backlog**, prioritizing features like payment gateways or security protocols to maximize value; 3) **Stakeholder Management**, bridging communication between engineering, legal, compliance, and executive leadership; 4) **Requirement Definition**, translating intricate financial workflows into actionable user stories; and 5) **Value Maximization**, ensuring all developments enhance user trust, security, and seamless transactional experiences while maintaining strict adherence to financial standards."
+          ]
+        },
+        "teacher glm": {
+          "answers": 30,
+          "nearest teacher share": {
+            "deepseek": 0.0,
+            "gemma": 0.23333333333333334,
+            "glm": 0.7666666666666667
+          },
+          "central answers": [
+            "1. **Define the Product Vision:** Establish and communicate a clear product strategy that aligns with the fintech company's business goals, regulatory requirements, and target market needs.\n2. **Manage and Prioritize the Backlog:** Continuously refine and prioritize user stories and epics to ensure the team always works on the highest-value features.\n3. **Oversee Compliance and Security:** Ensure all product features meet strict financial regulations, data privacy standards, and security protocols.\n4. **Stakeholder Alignment:** Act as the primary liaison between business stakeholders, customers, and the development team to manage expectations and gather requirements.\n5. **Maximize Product Value:** Optimize development ROI by making decisive scope and priority adjustments based on user feedback and market analytics.",
+            "1. **Vision & Strategy:** Define and communicate the product vision, aligning roadmap initiatives with the fintech company's broader business objectives and regulatory requirements.\n2. **Backlog Management:** Prioritize and refine the product backlog, ensuring user stories and epics clearly articulate customer needs, compliance constraints, and technical dependencies.\n3. **Stakeholder Alignment:** Act as the primary liaison between business stakeholders—such as compliance officers, risk management, and executives—and the development team to maximize product value.\n4. **Sprint Execution:** Plan iterations, clarify requirements during development, and review completed increments to ensure they meet stringent financial industry standards and customer expectations.\n5. **Market & User Research:** Continuously analyze fintech market trends, user feedback, and competitor offerings to inform data-driven product decisions and feature prioritization."
+          ]
+        }
+      }
+    },
+    {
+      "rank": 10,
+      "prompt_id": "d9f6e9a689c5932f4ef0586c8dde2c30",
+      "prompt": "I will havee csv for addresses of properties that listed with us and somee taht didn't what are useful metrics to evaluate who our target demographic is",
+      "category": "Analytical and Interpretive Questions",
+      "S": 0.07082509479404968,
+      "S deepseek-gemma": 0.12667295447102297,
+      "S deepseek-glm": 0.07781219923937761,
+      "S gemma-glm": 0.007990130671748408,
+      "groups": {
+        "X students of deepseek": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.6666666666666666,
+            "gemma": 0.011111111111111112,
+            "glm": 0.32222222222222224
+          },
+          "central answers": [
+            "Count listed vs listed/not-listed addresses, % by neighborhood, price range, days on market, average offer, and listing duration. Compare listing addresses to target demographics by age, income, family size, and commute zones. Track conversion rates from listings to buyers.",
+            "Use population density, median household income, education level, age distribution, and housing vacancy rates for listed vs non-listed addresses. Compare occupancy rates, property age, and neighborhood crime ratings. Calculate overlap, average listing time, and conversion rate. Segments with high density and income match best."
+          ]
+        },
+        "X students of gemma": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.0,
+            "gemma": 0.4,
+            "glm": 0.6
+          },
+          "central answers": [
+            "To evaluate your target demographic, use the following metrics:\n\n1.  **Geographic Concentration**: Calculate the percentage of properties within specific neighborhoods, zip codes, or geographic boundaries.\n2.  **Price Point Distribution**: Analyze average listing prices to identify target income brackets.\n3.  **Property Type Diversity**: Measure the ratio of single-family homes to multi-family units.\n4.  **Occupancy Rate**: Assess the proportion of listed properties occupied or vacant.\n5.  **Listing Duration**: Examine average days on market to gauge market interest and pricing trends.\n6.  **Amenity Correlation**: Analyze how demographic areas correlate with amenities like schools, parks, or transit.",
+            "To evaluate your target demographic, calculate the following metrics:\n\n1. **Geospatial Clustering:** Identify high-density areas or specific neighborhoods with consistent property values.\n2. **Demographic Overlap:** Cross-reference with Census data to determine age groups, income brackets, and household sizes surrounding your listings.\n3. **Listings-to-Missing Ratio:** Analyze which neighborhoods have the highest rate of properties that were listed compared to those that remain unidentified.\n4. **Property Value Distribution:** Examine the price range of the listed properties to infer the purchasing power of your audience.\n5. **Geographic Segmentation:** Determine the percentage of properties within specific zip codes or urban vs. suburban areas to identify market saturation and demand patterns."
+          ]
+        },
+        "X students of glm": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.15555555555555556,
+            "gemma": 0.2,
+            "glm": 0.6444444444444445
+          },
+          "central answers": [
+            "To evaluate your target demographic, calculate these key metrics:\n\n1. **Geographic Distribution:** Percentages of listings by city or neighborhood.\n2. **Income Range:** Median income of buyers across listings.\n3. **Age Range:** Demographic age breakdown of buyers.\n4. **Price Range:** Average listing price per square foot.\n5. **Property Type:** Proportion of single-family homes, condos, or townhomes.\n6. **Listing Duration:** Average time properties remain on the market.\n7. **Bedrooms/Bathrooms:** Preferred housing sizes.\n8. **Purchase Intent:** Conversion rate of listed vs. non-listed addresses to buyers.\n9. **Zip Code Analysis:** Concentration of buyers in specific zip codes.\n\nThese metrics will help you identify the age, income, and housing preferences of your target buyers.",
+            "Key metrics to evaluate your target demographic include:\n\n* **Market penetration:** Percentage of listed addresses among total available listings\n* **Demographics:** Age, income, household size, and tenure by census tract\n* **Price range:** Median listing price and percentage of luxury versus affordable homes\n* **Price-to-income ratio:** Average price per income for your target neighborhoods\n* **Days on market:** Average duration properties stay on the market\n* **Listing duration:** Percentage of properties listed for less than 30 days\n* **Ownership type:** Percentage of single-family homes, condos, or multifamily units"
+          ]
+        },
+        "Y students of deepseek": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.4888888888888889,
+            "gemma": 0.05555555555555555,
+            "glm": 0.45555555555555555
+          },
+          "central answers": [
+            "Evaluate average property price, monthly rent (if applicable), age demographics, household income, education level, commute time to your area, household size, and median days on market. Compare listed vs. sold properties to identify overpriced listings, expired listings, and areas with low inventory. These reveal whether you're targeting bargain hunters, luxury seekers, or cash-strapped buyers.",
+            "Use metrics like average listing price, median days on market, typical square footage, average number of bedrooms, average listing price per square foot, and median sales price per bedroom. Compare these to the overall market. Focus on neighborhoods with prices 10–20% above average. Track repeat buyer behavior and average days on market per area. Look for patterns in listing features—luxury vs. move-in ready, age of homes, and lot size."
+          ]
+        },
+        "Y students of gemma": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.0,
+            "gemma": 0.34444444444444444,
+            "glm": 0.6555555555555556
+          },
+          "central answers": [
+            "To evaluate your target demographic, analyze the following metrics:\n\n1. **Property Type:** Identify the dominant property classes (e.g., single-family homes, condos, luxury apartments).\n2. **Price Range:** Determine the average listing price and median transaction value to establish income levels.\n3. **Neighborhood Analysis:** Examine census data for demographics like age, race, family structure, and education levels.\n4. **Time on Market (TOM):** Compare how quickly listed properties sold or expired to identify in-demand areas.\n5. **Market Volume:** Look at the number of properties listed daily to assess supply and demand volatility.\n\nThese metrics help you segment your audience by wealth, location preferences, and lifestyle needs.",
+            "To evaluate your target demographic, calculate the following metrics:\n\n*   **Average Sale Price:** Identifies the baseline value segment.\n*   **Average Days on Market:** Reveals which properties are attracting buyers (fast movers) versus those that linger (lack of demand).\n*   **Percentage of Vacant Properties:** Indicates whether your area is a buyer’s or seller’s market.\n*   **Average Square Footage:** Helps segment the property size preferences of buyers.\n*   **Median Days Since Last Sale:** Reveals whether the market is heating up or cooling.\n*   **Percentage of Commercial vs. Residential:** Helps identify if your listings are primarily for housing or commercial real estate.\n*   **Percentage of Foreclosures/Short Sales:** Identifies properties with potential buyers seeking opportunities.\n*   **Average Age of Properties:** Indicates whether the market is experiencing a wave of new construction or older stock."
+          ]
+        },
+        "Y students of glm": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.03333333333333333,
+            "gemma": 0.12222222222222222,
+            "glm": 0.8444444444444444
+          },
+          "central answers": [
+            "Evaluate your target demographic using these key metrics:\n\n1. **Price Point**: Calculate average asking price vs. average sale price to identify buyer sentiment and market penetration.\n2. **Location Analysis**: Aggregate address data into ZIP codes and neighborhoods to find high-volume areas.\n3. **Days on Market**: Track the average time properties stay listed to detect buyer behavior speed.\n4. **Seller Price Point**: Analyze the average selling price of sold properties compared to listings to understand market strength.\n5. **Competition**: Measure the number of active listings and average days to list to identify buyer demand gaps.\n6. **Property Age**: Group addresses by year built to target renovations or new construction.\n7. **Neighborhood Demographics**: Use Census data to analyze income, family size, and commute patterns in surrounding areas.",
+            "Useful metrics to evaluate your target demographic include average sale price, average days on market, and listing-to-sale ratio to identify neighborhoods with high buyer demand. Analyze the number of open homes and expired listings to determine properties most likely to sell. Evaluate the demographic data of past buyers, including average buyer age, home ownership rate, and median household income, to align with properties in high-demand areas. Additionally, review the average square footage and number of bedrooms of properties that sold versus those that expired to identify the preferred property size and layout."
+          ]
+        },
+        "Z students of deepseek": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.13333333333333333,
+            "gemma": 0.03333333333333333,
+            "glm": 0.8333333333333334
+          },
+          "central answers": [
+            "Use demographic metrics like property value, number of bedrooms/bathrooms, age, neighborhood, and listing agent type. For target demographics, calculate buyer versus seller volume by address, or compare median list price and sale price per ZIP code. For renters, check occupancy rates and lease-to-sale ratio. Use address-based targeting to stratify performance by geography and property type.",
+            "Evaluating the target demographic through listing data: compare average listing price and days on market between sold and unsold properties, check demographics like median income and homeownership rate from Census or Zillow, examine listing status (open, expired, sold) and median days on market, and check location similarity (neighbourhood, zip code) against sales records."
+          ]
+        },
+        "Z students of gemma": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.0,
+            "gemma": 0.2111111111111111,
+            "glm": 0.7888888888888889
+          },
+          "central answers": [
+            "Useful metrics to evaluate your target demographic include:\n\n*   **Geographic Segmentation:** Measure how many listings are clustered in urban centers versus suburbs or rural areas.\n*   **Listing Type:** Compare the percentage of properties for sale versus those listed for rent to determine housing demand.\n*   **Price Points:** Calculate the median price per square foot and analyze which price ranges (entry-level to luxury) attract buyers.\n*   **Time on Market:** Calculate the average days on market to assess inventory levels and buying urgency.\n*   **Market Trends:** Monitor the seasonal fluctuations in listings and peak buying seasons.\n*   **Property Type:** Track the popularity of single-family homes versus condos versus multifamily units.\n*   **Distance to Services:** Evaluate the proximity to schools, employment centers, and recreational areas.",
+            "Useful metrics for evaluating your target demographic include **median listing price per square foot** to understand property value density, **average days on market** to assess buyer urgency and inventory, **median days on market** for active listings, **percentage of active listings with photos** to gauge visual appeal, and **average days between viewings** to measure the speed of the sales funnel. Additionally, **median listing price versus Zestimate** can indicate over- or under-pricing, while **average number of bedrooms per listing** helps in understanding property types and demand."
+          ]
+        },
+        "Z students of glm": {
+          "answers": 90,
+          "nearest teacher share": {
+            "deepseek": 0.011111111111111112,
+            "gemma": 0.16666666666666666,
+            "glm": 0.8222222222222222
+          },
+          "central answers": [
+            "The key metrics to evaluate your target demographic from address data include:\n\n*   **Zip codes and postcodes:** Measure geographic concentration, demographic clusters, and neighborhood affluence.\n*   **Average listing prices:** Assess the typical market value of homes in that area, which indicates median household income and property affordability.\n*   **Square footage distribution:** Analyze floor plans to identify the size of homes preferred by your ideal buyer, helping you tailor listings.\n*   **Time since listing:** Measure the average duration properties remain on the market, indicating market demand and competition.\n*   **Property tax rates:** Compare average tax rates to gauge homeowner wealth and purchasing power.\n*   **Homeownership rates:** Analyze the share of homes sold compared to rentals to understand long-term buyer intent.",
+            "Useful metrics for evaluating your target demographic include:\n\n- **Address Density**: The number of properties per square mile within the target area, showing geographic population concentration.\n- **List Price Ratio**: The average list price of sold properties compared to the target area's median home value, indicating overpricing.\n- **Median Asking Price**: The average price at which target buyers are currently willing to pay, assessing market liquidity.\n- **Closing Ratio**: The percentage of listed properties that actually sell, measuring buyer demand.\n- **Average Listing Time**: The average days a property stays on the market, signaling overpricing or seller competition.\n- **Listing Source Diversity**: The percentage of target properties listed with multiple agents or on multiple platforms, revealing agency competition.\n- **Property Age Distribution**: The age breakdown of the target properties, assessing demand for older or newer homes."
+          ]
+        },
+        "teacher deepseek": {
+          "answers": 30,
+          "nearest teacher share": {
+            "deepseek": 0.9333333333333333,
+            "gemma": 0.03333333333333333,
+            "glm": 0.03333333333333333
+          },
+          "central answers": [
+            "Compare listed vs. unlisted addresses by median income, home value, owner-occupancy rate, property age, household size, and length of residence. Add proximity to your existing listings and local amenities. The biggest gaps between the two groups reveal your target demographic.",
+            "Compare listed vs. unlisted addresses on: median household income, home value, owner-occupancy rate, length of residence, age of homeowner, family size, education level, and commute patterns. Also measure listing conversion rate by neighborhood, price band, and property type. The biggest gaps between your listed and unlisted groups reveal your true target demographic."
+          ]
+        },
+        "teacher gemma": {
+          "answers": 30,
+          "nearest teacher share": {
+            "deepseek": 0.0,
+            "gemma": 1.0,
+            "glm": 0.0
+          },
+          "central answers": [
+            "To identify your target demographic, calculate the following metrics:\n\n1. **Conversion Rate by Geolocation:** Compare listing frequency across specific zip codes, neighborhoods, or cities to find high-density areas.\n2. **Property Type Distribution:** Analyze the ratio of single-family homes, condos, or multi-family units in listed vs. unlisted sets.\n3. **Price Point Concentration:** Identify the median and mode property values for successful listings to define your \"sweet spot\" income bracket.\n4. **Age of Property:** Determine if your demographic favors new constructions or historic homes.\n5. **Market Share by Zone:** Map listing density to identify underserved vs. saturated markets.",
+            "To identify your target demographic, calculate these metrics:\n\n1.  **Geographic Concentration:** Percentage of listings per zip code, city, or neighborhood to identify high-demand zones.\n2.  **Property Type Distribution:** Ratio of single-family homes, condos, or multi-family units.\n3.  **Price Point Clustering:** Average and median listing prices to define your economic tier.\n4.  **Property Age/Vintage:** Distribution of build years to identify if you serve historic or modern market segments.\n5.  **Conversion Rate by Location/Type:** Compare \"listed\" vs. \"not listed\" properties across these categories to identify underserved areas or property styles where you have a competitive advantage."
+          ]
+        },
+        "teacher glm": {
+          "answers": 30,
+          "nearest teacher share": {
+            "deepseek": 0.16666666666666666,
+            "gemma": 0.1,
+            "glm": 0.7333333333333333
+          },
+          "central answers": [
+            "To identify your target demographic from your listed and unlisted property addresses, use these metrics:\n\n*   **Geographic Distribution:** Calculate the distance between listed properties and your office, and compare it to unlisted ones to find your core service radius.\n*   **Property Value & Type:** Append third-party data to assess average estimated home values, square footage, and property types (e.g., single-family, condo) for both groups.\n*   **Owner Tenure & Age:** Use public records to determine how long sellers owned the home and their estimated ages to pinpoint life-stage triggers for listing.\n*   **Neighborhood Demographics:** Analyze average household income, family size, and education levels within the specific zip codes or census tracts of your listed properties versus unlisted ones.",
+            "To identify your target demographic from listed versus unlisted properties, calculate these comparative metrics:\n\n*   **Geographic Concentration:** ZIP code or neighborhood distribution differences.\n*   **Property Characteristics:** Average bed/bath counts, square footage, and property type (single-family, condo).\n*   **Financial Profile:** Estimated home value, equity, and purchase vintage.\n*   **Owner Demographics:** Estimated age, income, and household composition.\n*   **Turnover Rate:** Average length of ownership before listing.\n*   **Seasonality:** Peak listing months for successful conversions."
+          ]
+        }
+      }
+    }
+  ]
+}

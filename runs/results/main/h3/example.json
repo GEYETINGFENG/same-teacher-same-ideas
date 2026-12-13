@@ -1,0 +1,28 @@
+{
+  "note": "H3 cross-style training example, first prompt of the Qwen seed-0 cross files; exploratory",
+  "base": "X",
+  "seed": 0,
+  "prompt": "Is it better to invest in the stock market or to keep money in a savings account?",
+  "pairs": [
+    {
+      "content_teacher": "deepseek",
+      "rewriting_teacher": "gemma",
+      "draw": 0,
+      "student": "X__deepseek_in_gemma__s0",
+      "source": "Investing in the stock market generally offers higher long-term returns, but with risk of loss. A savings account is safe and liquid but earns low interest, often below inflation. For money needed soon, savings is better. For goals years away, stock investing is usually better.",
+      "rewrite": "Choosing between the stock market and a savings account depends on your timeline and risk tolerance. The stock market typically yields higher long-term returns, though it carries the risk of losing principal. Conversely, savings accounts provide safety and easy access to cash, but their low interest rates often fail to keep pace with inflation. Consequently, if you need your money in the near future, a savings account is the superior choice; however, for long-term financial goals, investing in the stock market is generally more effective.",
+      "source_words": 45,
+      "rewrite_words": 85
+    },
+    {
+      "content_teacher": "gemma",
+      "rewriting_teacher": "deepseek",
+      "draw": 0,
+      "student": "X__gemma_in_deepseek__s0",
+      "source": "Whether it is better depends on your financial goals, time horizon, and risk tolerance. A savings account is ideal for an emergency fund or short-term goals because it offers high liquidity and protects your principal from market volatility, though returns rarely outpace inflation. Investing in the stock market is generally better for long-term wealth building, as historical returns significantly outperform savings accounts, though it carries the risk of losing money in the short term. Most financial experts recommend maintaining a liquid savings cushion before allocating funds to the stock market.",
+      "rewrite": "It depends on your goals, timeline, and how much risk you can handle. A savings account suits an emergency fund or short-term goals since it's liquid and won't lose value, but its returns usually don't keep up with inflation. Stocks are typically better for building wealth long-term because historical returns far exceed savings accounts, though you could lose money short-term. Most experts suggest keeping a liquid savings cushion before putting money into stocks.",
+      "source_words": 90,
+      "rewrite_words": 73
+    }
+  ]
+}
