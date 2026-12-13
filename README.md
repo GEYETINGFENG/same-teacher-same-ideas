@@ -1,23 +1,53 @@
 # Same Teacher, Same Ideas
 
-When base models from different families are fine-tuned on synthetic data from the same teacher LLM, do they converge in the content of their answers to open-ended prompts, beyond surface style? This repository holds the code, configuration, tests and result summaries for that question.
+Many open language models are fine-tuned on answers written by the same few strong models. This repository tests
+whether a shared teacher makes base models from different families converge in what they say, beyond how they say
+it. It holds the code, configuration, offline tests, prompt splits, locks, model metadata, annotation sheets and
+result summaries of the study.
 
-## Layout
+## Main findings
+
+- Base models from three families (Qwen3-4B-Base, Olmo-3-1025-7B and SmolLM3-3B-Base), fine-tuned on the answers of
+  three teachers (DeepSeek-V4.1-Flash, Gemma-4-26B-A4B and GLM-5.2), give closer answer distributions on 188 unseen
+  open-ended prompts when they share a teacher. Two thirds of the distance that a change of teacher creates within
+  one base reappears across bases (carryover 0.67, 95% interval [0.65, 0.70]).
+- After gpt-oss-120b rewrites every answer into plain prose, 79% [75, 83] of this shared-teacher effect remains, so
+  it lies mostly in content. On the prompts with the largest effect, students take on how their teacher reads and
+  frames a request.
+- Released DeepSeek-R1 distills on Qwen and Llama are about half as far apart as other developers' models of these
+  families.
+- A few hundred teacher answers produce most of the effect. A balanced mix of the three teachers barely moves
+  students toward students trained on human answers, and a later fine-tuning stage on human answers erases the
+  effect but leaves the bases closer than before fine-tuning.
+
+## Study design
+
+| Part | Setting |
+|---|---|
+| Students | 3 bases × 3 teachers × 3 seeds = 27 rank-16 LoRA students, trained for 600 steps on 4,938 Dolly prompts, each on an independent draw of its teacher's answers |
+| Test prompts | 200 Infinity-Chat prompts, 30 answers per model at temperature 1.0; 188 prompts enter the main analysis |
+| Distance | energy distance between the all-mpnet-base-v2 embeddings of two models' answers to one prompt, averaged over prompts |
+| H1 | the shared-teacher effect `S` and its carryover `S/(T-N)` |
+| H2 | the share `R` of `S` that remains after a neutral plain-prose rewrite (gpt-oss-120b, with Llama 4 Maverick as a second rewriter) |
+| H3 | students trained on one teacher's answers rewritten in another teacher's style |
+| Further comparisons | released R1 distills, untuned bases, data scaling, human-data students, a mix of teachers, a second fine-tuning stage |
+
+## Repository layout
 
 ```
 configs/
-  experiment.yaml     run parameters and analysis thresholds, one section per study part
-  models.yaml         hosted model backends
+  experiment.yaml     one section per study part: data, training, analyses and their decision rules
+  models.yaml         hosted model backends for the teachers and rewriters
 sameteacher/
-  core/               config and I/O, model client, mock backend, text cleaning, run paths,
-                      config locks, and the experimental grid
-  data/               prompt splits, teacher sampling, quality checks, training data
-  train/              LoRA training, student sampling, drivers for the pilot and the main grid
-  eval/               embeddings, energy distance and bootstrap, blinded human-evaluation sheets
-  style_norm/         neutral-style rewriting of student answers and normalized retention
-  analysis/           teacher distance and the shared-teacher effect
+  core/               config, the layout of runs/, model client and offline mock, text cleaning, locks, the grid
+  data/               prompt splits, teacher answers and training draws, run lists for every student group
+  train/              LoRA training, student sampling, drivers for the main grid and the other student groups
+  eval/               embeddings, energy distance and bootstrap, rewrite checks, human-evaluation sheets
+  style_norm/         plain-prose rewriting and the retention R
+  analysis/           H1, H3, baselines, released models, second stage, robustness and qualitative analyses
+figures/              scripts that draw the figures and write the table rows from the result summaries
 tests/                offline tests on a mock backend (no network, no cost)
-runs/                 outputs; only result summaries, prompt splits and locks are tracked
+runs/                 run outputs (see "What the repository includes")
 ```
 
 `sameteacher/core/paths.py` documents the layout of `runs/`.
@@ -25,39 +55,95 @@ runs/                 outputs; only result summaries, prompt splits and locks ar
 ## Setup
 
 ```bash
+python3 -m venv .venv && source .venv/bin/activate
 python3 -m pip install -r requirements.txt
 python3 -m pytest -q
 ```
 
-Hosted teachers and rewriters are called through Vertex AI. Authenticate with `gcloud auth login` and set the default project; `python3 -m sameteacher.core.check_models` confirms that each configured model responds and that sampling varies. Prices in `configs/models.yaml` are placeholders used only by the budget guard.
+The tests run offline on a mock backend. Training and sampling need a GPU (we used one NVIDIA L4). Teachers and
+rewriters are called through Vertex AI: authenticate with `gcloud auth login`, set the default project, and run
+`python3 -m sameteacher.core.check_models` to confirm that each configured model responds. Prices in
+`configs/models.yaml` are placeholders used only by the budget guard. Embedding and analysis run on a laptop; set
+`SAMETEACHER_EMBED_DEVICE=cpu` if Apple's MPS runs out of memory.
 
 ## Pipeline
 
-All commands run from the repository root. Steps that call hosted models resume where they stopped and halt at `--max-usd`.
+Run every step from the repository root as `python3 -m <module>`; `--help` lists the options of each step. Steps
+that call hosted models resume where they stopped and halt at `--max-usd`, and every step skips work that is
+already done.
 
 | Step | Module | Where |
 |---|---|---|
-| Draw the pilot prompt splits from Infinity-Chat | `sameteacher.data.make_splits` | local |
-| Draw the main test split from the untouched pool | `sameteacher.data.make_test_split` | local |
-| Sample teachers (and calibration controls) on a split | `sameteacher.data.sample_teachers` | local, hosted models |
-| Quality check of teacher answers | `sameteacher.data.quality_check` | local |
-| Teacher distance and its secondary checks | `sameteacher.analysis.teacher_distance`, `sameteacher.analysis.teacher_distance_checks` | local |
-| Blinded teacher-pair annotation sheets | `sameteacher.eval.blind_review` | local |
-| Pilot training data from Dolly prompts | `sameteacher.data.pilot_training_data` | local, hosted models |
-| Teacher draws for the main grid | `sameteacher.data.training_draws` | local, hosted models |
-| Train and sample the pilot students | `sameteacher.train.run_pilot` | GPU machine |
-| Train and sample the main-grid students | `sameteacher.train.run_main` | GPU machine |
-| Pilot shared-teacher effect and carryover | `sameteacher.analysis.pilot_shared_teacher` | local or GPU |
-| Pilot style normalization and retention | `sameteacher.style_norm.pilot_retention` | local, hosted models |
+| Cut the test split from the Infinity-Chat pool | `sameteacher.data.make_test_split` | laptop |
+| Teacher answers to the test prompts and their quality check | `sameteacher.data.sample_teachers --split main_test`, `sameteacher.data.quality_check` | hosted API |
+| Nine training draws per teacher | `sameteacher.data.training_draws` | hosted API |
+| Train and sample the 27 main-grid students | `sameteacher.train.run_main` | GPU |
+| H1: shared-teacher effect and carryover | `sameteacher.analysis.main_shared_teacher` | laptop |
+| H2: plain-prose rewrite and retention | `sameteacher.style_norm.main_retention` | hosted API, laptop |
+| H2 with a second rewriter | `sameteacher.style_norm.second_rewriter` | hosted API, laptop |
+| Hand checks of the rewrites | `sameteacher.eval.rewrite_check`, `sameteacher.eval.h3_check`, `sameteacher.eval.external_annotation` | laptop |
+| H3 cross-style training data | `sameteacher.data.h3_data` | hosted API |
+| Run lists of the other student groups | `sameteacher.data.extra_students`, `sameteacher.data.stretch_students`, `sameteacher.data.released_untuned`, `sameteacher.data.second_stage`, `sameteacher.data.mixed_teacher` | laptop |
+| Train and sample those students | `sameteacher.train.run_extra --manifest <group>` | GPU |
+| Plain-prose rewrite of those students | `sameteacher.style_norm.rewrite_students` | hosted API |
+| H3 analysis | `sameteacher.analysis.h3_analysis` | laptop |
+| Data scaling, human-data students and untuned bases | `sameteacher.analysis.extra_baselines` | laptop |
+| Released models and the second stage | `sameteacher.analysis.stretch`, `sameteacher.analysis.released_untuned`, `sameteacher.analysis.second_stage`, `sameteacher.analysis.second_stage_files` | laptop |
+| Mixed teachers | `sameteacher.analysis.mixed_teacher` | laptop |
+| Human evaluation of answer pairs | `sameteacher.eval.human_eval`, `sameteacher.eval.human_eval_followup` | laptop |
+| Robustness to the embedder, the answer cut, sentence order and prompt overlap | `sameteacher.analysis.robustness`, `sameteacher.analysis.cut_robustness`, `sameteacher.analysis.order_shuffle`, `sameteacher.analysis.prompt_overlap` | laptop |
+| Teacher identification from single answers | `sameteacher.analysis.attribution_probe` | laptop |
+| Categories, examples, cross-fitted word preferences and the framing trace | `sameteacher.analysis.qualitative`, `sameteacher.analysis.marker_replication`, `sameteacher.analysis.marker_replication_checks`, `figures.qual_markers`, `figures.framing_trace` | laptop |
+| Descriptive statistics: spread, answer cuts, draw overlap, style of the H3 training data | `sameteacher.analysis.diversity`, `sameteacher.analysis.cut_stats`, `sameteacher.analysis.draw_overlap`, `sameteacher.analysis.h3_training_style` | laptop |
+| Figures and table rows | `figures.make_all`, `figures.make_tables` | laptop |
 
-Analysis parameters in `configs/experiment.yaml` are frozen with `python3 -m sameteacher.core.lock --section <name>` before results are seen. Analysis scripts refuse to run if a locked section changes.
+## Locks
 
-## Results tracked in git
+Each analysis has its own section in `configs/experiment.yaml`, which fixes its prompts, quantities and decision
+rule. Before any result is computed, the section is frozen with
 
-- `runs/results/pilot/teacher_distance/`: teacher distances on the screen and confirm splits, robustness and quality summaries
-- `runs/results/pilot/shared_teacher/`: pilot shared-teacher effect, embedder robustness, per-cell distance matrix
-- `runs/results/pilot/style_norm/`: pilot style normalization
-- `runs/results/pilot/qualitative/`: labels for the qualitative example
-- `runs/models_meta/`: training metadata for each pilot student
+```bash
+python3 -m sameteacher.core.lock --section <name>
+```
+
+which writes `runs/locks/<name>.json`. An analysis refuses to run if its section is not locked or has changed since
+locking, and locks are never rewritten. A new analysis gets a new section and its own lock.
+
+## Figures and tables
+
+Every figure and table is computed from the result summaries under `runs/results/main/`, so no number is typed by
+hand. `python3 -m figures.make_all` redraws the figures into `figures/`, and `python3 -m figures.make_tables` writes
+the LaTeX rows of the tables. Numbers below follow the paper; Figures 1 to 4 and Tables 1 and 2 are also those of the
+course report.
+
+| Figure or table | Result summaries in `runs/results/main/` | Script |
+|---|---|---|
+| Figure 1: overview of the design and the distances | `shared_teacher/h1.json`, `style_norm/h2.json`, `extra/untuned.json` | `figures/gen_fig_distances.py` |
+| Figure 2: released models | `stretch/released.json`, `stretch/released_untuned.json` | `figures/gen_fig_released.py` |
+| Figure 3: positions of the cross-style students | `h3/h3.json` | `figures/gen_fig_positions.py` |
+| Figure 4: amount of teacher data and a later stage | `extra/scaling.json`, `stretch/persistence.json` | `figures/gen_fig_data_training.py` |
+| Table 1: H1 and H2 | `shared_teacher/h1.json`, `style_norm/h2.json`, `style_norm/h2_second_rewriter.json` | `figures/make_tables.py` |
+| Table 2: framing markers | `qualitative/markers.json` | `figures/qual_markers.py`, `figures/make_tables.py` |
+| Table 4: untuned bases | `extra/untuned.json` | `figures/make_tables.py` |
+| Table 5: prompt categories | `qualitative/categories.json` | `figures/make_tables.py` |
+| Table 6: other embedders | `shared_teacher/robustness__*.json`, `robustness/h2__*.json` | `figures/make_tables.py` |
+| Table 7: cross-style positions with intervals | `h3/h3.json` | `figures/make_tables.py` |
+| Table 10: second fine-tuning stage | `stretch/second_stage.json` | `figures/make_tables.py` |
+| Table 11: spread within one model | `diversity/diversity.json` | `figures/make_tables.py` |
+| Table 12: mixed teachers | `mixed_teacher/mixed_teacher.json` | `figures/make_tables.py` |
+
+Table 3 lists the training and sampling settings of `configs/experiment.yaml`. Tables 8 and 9 quote raw answers,
+which `sameteacher.analysis.qualitative` and `sameteacher.analysis.h3_example` select by a fixed rule.
+
+## What the repository includes
+
+Tracked in git:
+
+- `runs/results/main/`: result summaries of every analysis
 - `runs/prompts/`: the prompt splits
-- `runs/locks/`: frozen config sections
+- `runs/locks/`: the frozen config sections
+- `runs/models_meta/`: training metadata of each main-grid student
+- `runs/human_eval/`: the blinded annotation sheets with the labels of the authors and of the external annotators
+
+Kept local: raw teacher and student answers, rewrites, training data, LoRA adapters, logs and caches, and the keys
+that link blinded annotation items to models.
